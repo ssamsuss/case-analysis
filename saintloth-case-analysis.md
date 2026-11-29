@@ -2,15 +2,15 @@
 
 **Basis and limits.** Built from four sources: the defense slide deck ("Details for DFE with messages"), the Preliminary Hearing Officer (PHO) report of 10 Aug 2026, from section 22 on the government's 26-page evidence packet, which holds the complete undercover log, in section 37 the charge sheet as preferred on 24 June 2026, and in section 38 a photograph of a letter he wrote in jail in May 2026. Not reviewed: the interview video, the phone extraction, the ad, any forensic report. I am not a lawyer and this is not legal advice. Statements of law are my understanding, and defense counsel should confirm each one.
 
-**Updated 29 Nov 2026.** Later sections take further material in the order it was supplied. Section 8: the deck's timeline slide and one interview statement, as relayed and not as heard on the video. Section 9: the two-day timeline and the "Ok. Where at?" point. Section 10: the single account of May 1 the defense then put forward. Section 11: three further points, and whether the image search counts as a disclosure that she was an adult. Section 12: a college email posted on the profile, and how the undercover number appeared in the texting app. Section 13: his responses to points in this analysis, including that he had meant to block the number. Section 14: the provider's help pages, and the record of the habit. Section 15: his answers to the questions in 14.4, which reopen whether her conversation had been deleted. Section 16: his answers to the cross-examination questions in section 6. Section 17: his response on how this text is to be used, with each point sorted by the record that supports it. Section 18: whether hypnosis could be used to recover his memory. Section 19: four objections to this analysis, which lead to three corrections and a restatement of his account in his own terms. Section 20: a fifth point, on his nervousness at the hotel and what it shows about intent, with the reported cases found. Section 21: Spec 3 element by element, with what the government has to prove at a general court-martial and where its proof is strongest and weakest. Section 22: the evidence packet, read directly, with the DPS report, the vehicle inventory and the Army CID report set against the complete log. Section 23: the search for comparable cases, with the outcome of each and whether it was appealed. Section 24: whether the removal of the texting apps reads as abandonment or as destruction of evidence, with the rule, the cases and a correction to the account of one federal case. Section 25: what the texting account may show, what each finding would be worth depending on whether it comes through counsel or from a look of his own, and what follows if one message there differs from the log. Section 26: four statements about opening the account, tested against the fact that the seized phone has been in airplane mode since the interview, and the provider's stated limit of six months for message content on inactive accounts. Section 27: the reasons not to log in to the texting account, stated one by one and set against the risk that the messages are lost, with the new detail that a paid plan kept the number until 26 July 2026. Section 28: his replies to section 27, with three corrections to it, and what a login does and does not change. Section 29: his doubts about his two lawyers, what the advice to wait does and does not cover, and questions for each lawyer with answers that can be checked. Section 30: his clarification that his military counsel is not in doubt, what a government-funded examiner can and cannot get from the phone, and why a login is not a last resort. Section 31: what a record of arranging a meeting, driving to it and not meeting would be worth on each charge, and what it would cost. Section 32: his answer to the link drawn between "Cash right?" and the April 30 exchange about cash, an email from his military counsel that repeats in writing that he is not to investigate on his own, and one change to this analysis that follows from it. Section 33: his note that the email was the first he knew that the request for an examiner had been opposed, a clarification of what section 32 says about his testimony, and his claim that several conversations were running together on May 1, sorted into what the charges need and what the records would have to show. Section 34: a detail on each of the three things that his account asks a fact-finder to accept on his word: the list of numbers in the app and where he was when the messages were sent, the second photo, and what he did not tell the agents. Section 35: the treatment he has undertaken since the summer and his log of it: what the work is worth in each forum, how it can be used against him, who can be made to repeat what he says to each of the people helping him, what EMDR means for his testimony, and what the log needs before anyone but counsel sees it. Section 36: his statement that the recovery is for itself and is not meant for the case, and his decision not to give counsel the names of people who could speak for him at sentencing, tested against what a sentencing hearing decides on each possible finding, what such witnesses can do before a verdict, and what a refusal leaves behind. Section 37: the charge sheet as preferred, read directly, with what it settles about the wording of Specs 1 and 3, four suggested weaknesses in Spec 3, and whether dates given as "on or about" matter. Section 38: a letter he wrote in jail about three weeks after the arrest, read against the interview and the later accounts, what he said about the second photo on 28 Nov, and his reply on the words Spec 1 quotes. Section 39: five reasons given for thinking that the letter works in his favor, with the strengths and weaknesses of each as a reason to bring it in or keep it out, and who controls whether it is admitted. Section 40: the letter line by line, as a prosecutor would take it. Section 1 gives the current position. Sections 2 to 7 have been revised where later material changes them.
+**Updated 29 Nov 2026.** Later sections take further material in the order it was supplied. Section 8: the deck's timeline slide and one interview statement, as relayed and not as heard on the video. Section 9: the two-day timeline and the "Ok. Where at?" point. Section 10: the single account of May 1 the defense then put forward. Section 11: three further points, and whether the image search counts as a disclosure that she was an adult. Section 12: a college email posted on the profile, and how the undercover number appeared in the texting app. Section 13: his responses to points in this analysis, including that he had meant to block the number. Section 14: the provider's help pages, and the record of the habit. Section 15: his answers to the questions in 14.4, which reopen whether her conversation had been deleted. Section 16: his answers to the cross-examination questions in section 6. Section 17: his response on how this text is to be used, with each point sorted by the record that supports it. Section 18: whether hypnosis could be used to recover his memory. Section 19: four objections to this analysis, which lead to three corrections and a restatement of his account in his own terms. Section 20: a fifth point, on his nervousness at the hotel and what it shows about intent, with the reported cases found. Section 21: Spec 3 element by element, with what the government has to prove at a general court-martial and where its proof is strongest and weakest. Section 22: the evidence packet, read directly, with the DPS report, the vehicle inventory and the Army CID report set against the complete log. Section 23: the search for comparable cases, with the outcome of each and whether it was appealed. Section 24: whether the removal of the texting apps reads as abandonment or as destruction of evidence, with the rule, the cases and a correction to the account of one federal case. Section 25: what the texting account may show, what each finding would be worth depending on whether it comes through counsel or from a look of his own, and what follows if one message there differs from the log. Section 26: four statements about opening the account, tested against the fact that the seized phone has been in airplane mode since the interview, and the provider's stated limit of six months for message content on inactive accounts. Section 27: the reasons not to log in to the texting account, stated one by one and set against the risk that the messages are lost, with the new detail that a paid plan kept the number until 26 July 2026. Section 28: his replies to section 27, with three corrections to it, and what a login does and does not change. Section 29: his doubts about his two lawyers, what the advice to wait does and does not cover, and questions for each lawyer with answers that can be checked. Section 30: his clarification that his military counsel is not in doubt, what a government-funded examiner can and cannot get from the phone, and why a login is not a last resort. Section 31: what a record of arranging a meeting, driving to it and not meeting would be worth on each charge, and what it would cost. Section 32: his answer to the link drawn between "Cash right?" and the April 30 exchange about cash, an email from his military counsel that repeats in writing that he is not to investigate on his own, and one change to this analysis that follows from it. Section 33: his note that the email was the first he knew that the request for an examiner had been opposed, a clarification of what section 32 says about his testimony, and his claim that several conversations were running together on May 1, sorted into what the charges need and what the records would have to show. Section 34: a detail on each of the three things that his account asks a fact-finder to accept on his word: the list of numbers in the app and where he was when the messages were sent, the second photo, and what he did not tell the agents. Section 35: the treatment he has undertaken since the summer and his log of it: what the work is worth in each forum, how it can be used against him, who can be made to repeat what he says to each of the people helping him, what EMDR means for his testimony, and what the log needs before anyone but counsel sees it. Section 36: his statement that the recovery is for itself and is not meant for the case, and his decision not to give counsel the names of people who could speak for him at sentencing, tested against what a sentencing hearing decides on each possible finding, what such witnesses can do before a verdict, and what a refusal leaves behind. Section 37: the charge sheet as preferred, read directly, with what it settles about the wording of Specs 1 and 3, four suggested weaknesses in Spec 3, and whether dates given as "on or about" matter. Section 38: a letter he wrote in jail about three weeks after the arrest, read against the interview and the later accounts, what he said about the second photo on 28 Nov, and his reply on the words Spec 1 quotes. Section 39: five reasons given for thinking that the letter works in his favor, with the strengths and weaknesses of each as a reason to bring it in or keep it out, and who controls whether it is admitted. Section 40: the letter line by line, as a prosecutor would take it. Section 41: Spec 3 set against the four elements of an attempt, with what there is for the prosecution and for the defense under each, and the detail that the public docket lists three specifications under Article 80. Section 1 gives the current position. Sections 2 to 7 have been revised where later material changes them.
 
 ## 1. Bottom line
 
-*Current as of section 40.*
+*Current as of section 41.*
 
 **The charges**
 
-- **Spec 3** (attempted patronizing, as amended) is strong for the government, and age is irrelevant to it. It is strongest on the acts and the money. It is least proved on the kind of act he intended, on how firm the intent was, on what he had with him and on the terminal element. Those are points for counsel, and his testimony would probably close them (section 21). The charge sheet as preferred covers both days, names oral sex as the act and alleges discredit to the service. It says "solicit" and does not say "attempt," and the copy supplied shows no amendment (section 37). **Spec 4** should fall away: the PHO found no probable cause and the government said it would dismiss.
+- **Spec 3** (attempted patronizing, as amended) is strong for the government, and age is irrelevant to it. It is strongest on the acts and the money. It is least proved on the kind of act he intended, on how firm the intent was, on what he had with him and on the terminal element. Those are points for counsel, and his testimony would probably close them (section 21). The charge sheet as preferred covers both days, names oral sex as the act and alleges discredit to the service. It says "solicit" and does not say "attempt," and the copy supplied shows no amendment (section 37). Set against the four elements of an attempt, three are strongly proved and the contest is the intent: the act the sheet names, how firm the intent was, and the means to pay (section 41). **Spec 4** should fall away: the PHO found no probable cause and the government said it would dismiss. As relayed, the public docket now lists three specifications, all under Article 80 (section 41).
 - **Specs 1 and 2** turn on one question: on May 1, did he believe the person he was texting was under 16? There was no real child, so these are attempts, and an attempt is judged on the facts as the accused believed them. "Should have realized" is not the test. In the excerpts provided, age is never mentioned on May 1.
 - **Part of Spec 1 has an answer that does not depend on her age.** As relayed, the specification alleges that he communicated a wish to ejaculate on her, and that rests on his "Yes." The log shows "Yes" arriving two seconds after the line it is said to answer. That reading stood for months, until he was given the log and noticed the times (section 19.1). The charge sheet as preferred does not quote "Yes." It quotes "just you....then both" and the message about the car, which the timing does not remove. The point is now context for reading the first of those, and not an answer to part of the charge (section 37.2).
 
@@ -6178,3 +6178,207 @@ Each omission has an ordinary explanation: one page, written by hand, in jail, w
 3. **Three of the questions have no good answer on what is known:** what was "still open," what he realized in the car park, and why the letter does not say that he believed she was an adult. Counsel should hear his answer to each before anyone else does.
 4. **Two lines point to records worth having:** the pages open on the phone, and the source of the heart rate (section 38.10).
 5. **Section 1 has been updated.**
+
+## 41. Addendum 34, 29 Nov 2026: Spec 3 against the four elements of an attempt, for each side
+
+**What this covers.** A request, supplied after section 40: Spec 3 analyzed with everything provided so far, element by element, with what there is for the prosecution and for the defense under each. Section 21 did this from the offense as named. Section 37 read the charge sheet as preferred. This section puts the two together with what has come since: the complete log (section 22), the jail letter (sections 38 to 40) and two details relayed on 29 Nov 2026.
+
+1. On the Army's public docket, the three specifications are listed under Article 80.
+2. Reverse image searching is a habit of his, and records of earlier searches, each leading to a public profile, can be produced. He adds that he has been candid about his earlier conduct.
+
+I have not seen the docket entry, the sheet as referred, the video, the jail's property record or anything taken from the phone. Statements of law are my understanding, for counsel to confirm.
+
+**Short version**
+
+- Three of the four elements are strongly proved: the overt act, more than preparation, and the tendency to bring the offense about. The log and the arrest prove them, and he does not dispute what he did.
+- The contest is the second element, the specific intent, and within it three things: the act the sheet names, how firm the intent was, and the means to pay.
+- The best points for the defense are legal and documentary: the wording, the named act, the April 30 date and the property record. Counsel can make each without him.
+- The best points for the prosecution are his own: "Cash right?", "Ill give extra," the drive, and what he has said since about his routine.
+- His own statements divide the same way on every element. What he has said to answer Specs 1 and 2 supplies the intent for Spec 3.
+- On what is known, a finding of guilty on Spec 3 remains likely. What the defense can realistically take from it is April 30, the named act and an accurate record of what was and was not agreed.
+
+### 41.1 What has to be proved
+
+| | The element | Source |
+|---|---|---|
+| 1 | He did a certain overt act | Section 21.1 |
+| 2 | He did it with the specific intent to commit the offense | Section 21.1 |
+| 3 | The act amounted to more than mere preparation | Section 21.1 |
+| 4 | The act apparently tended to bring the offense about | Section 21.1 |
+
+The intent in the second element has to cover each part of the offense attempted, patronizing a prostitute: a sexual act with a person not his spouse; obtained in exchange for money; wrongfully; in circumstances that discredit the service. The sheet as preferred names the act as oral sex, covers April 30 and May 1, and names no amount and no overt act (section 37.2).
+
+**What the docket adds, as relayed.** Three specifications and not four fits the government's statement that it would dismiss Spec 4. Spec 3 is still charged as an attempt. If the case is on the docket it has probably been referred, which matters for any change to the wording (section 37.3). A docket entry gives the article and not the words, so the amended wording is still unseen.
+
+### 41.2 Element 1: an overt act
+
+**For the prosecution**
+
+- The log is the government's own exhibit, and it is complete (section 22.2). On May 1 it holds his messages from "Are you still around?" at 15:49:15 to "Ya" at 17:01:20.
+- The drive, from "Its 20 min away from me" at 15:58:25 to "I'm here" at 16:48:28.
+- The arrest, in the hotel's car park, in the space where he had parked, with his headlights on (section 22.6).
+- The sheet names no act, so the government may rely on any of these, or on all (section 21.1).
+
+**For the defense**
+
+- Nothing on whether the acts happened. He does not dispute them.
+- The DPS report says only that the number "was later confirmed" to be his, and does not say how (section 22.4). That is a point of proof for the agents to supply, and they will.
+- Which act the government relies on matters to the second element, because the intent has to be held when the act is done. A bill of particulars is the way to ask (section 37.4).
+- He has said that at least two of his messages were meant for other conversations (section 33.3). That does not take them out of this element. They were sent. It goes to intent.
+
+**Assessment.** Proved.
+
+### 41.3 Element 2: specific intent
+
+This is where the charge is contested. It has five parts.
+
+**(a) A sexual act, and the act the sheet names**
+
+*For the prosecution*
+
+- The setting: a number from an escort ad, a hotel room, a price, "2 for 1."
+- April 30, in the same conversation, 23 hours earlier: "An amazing bj," then "Ok" to "50," before any age was given (section 22.2). Oral sex is within the definition, and it is the act the sheet names.
+- "Just you....then both," and the message about the car with its offer of extra.
+- "Yes" at 15:59:21, on the government's reading of it.
+- What he has said about himself. The interview, as reported, admitted earlier patronizing (PHO finding 4g). The jail letter says "I frequently met escorts" and "I texted multiple escorts" (section 38.6). His account of a routine says the same (section 17.3).
+- The earlier image searches, if produced. Each was made on the photograph in an escort ad, so each is another occasion on which he was arranging to pay.
+
+*For the defense*
+
+- On May 1 he named no act. The explicit words that day were the agent's (section 22.9).
+- "Yes" arrived two seconds after the line it is said to answer, and after his own line about the distance (section 19.1).
+- Her line does not describe a "sexual act" as the law defines it, even on the government's reading (section 21.3).
+- The only words naming oral sex are from April 30. That was a different offer at a different price, and he ended it. To reach May 1 they have to be carried across the refusal (section 37.4).
+- The interview, as relayed, has him thinking about "just giving money and leaving." The letter says that "in many situations" he gave money without sex (section 38.7).
+- The earlier occasions can be objected to as other acts (M.R.E. 404(b)).
+- No condoms, by the letter, and none recorded in the packet (section 22.5). This is weak. The act named does not call for one, as his counsel pointed out (section 40.1).
+
+*Assessment.* The least proved part on the May 1 messages. A fact-finder is still likely to infer a sexual act from the setting and from April 30. The named act is the narrower and better point.
+
+**(b) In exchange for money**
+
+*For the prosecution*
+
+- "Cash right?" at 16:51:09, and her "yes."
+- "Ill give extra" at 16:58:19. It is his own offer, and "extra" assumes a price already understood.
+- "2 for 1 tonight 100," followed 18 seconds later by "Ok. Where st?"
+- April 30: "Ok" to "50," then "Prefer cash or cashapp?"
+- The letter's invitation to review his payment history (section 40.1).
+
+*For the defense*
+
+- He stated no price on May 1. The price, the room and the second woman were her proposals (section 22.9).
+- "Ok. Where st?" followed his own question about a car and her answer about a room. Nothing in it accepts a price (section 9.5).
+- What he had with him is not recorded. The packet lists no cash, and the inventory is incomplete (section 22.5). The Army court has held that arriving without the means to pay "does not prove an intent to pay" (*Penaloza*, section 20.4). The jail's property record decides whether this point exists.
+- Bank records for the afternoon, if they show no withdrawal (section 16.1).
+- His own answers: "Cash right?" was meant for another conversation, "100" was read as a time, and the extra was a test. The records go against the first two, and all three cost credibility (section 19.2).
+
+*Assessment.* Strong for the prosecution on his own words. The property record could add to it or take from it.
+
+**(c) How firm the intent was, and when**
+
+*For the prosecution*
+
+- Steady movement toward the hotel for an hour: the hotel search, the drive, "Yes" to "u getting close," "I'm here."
+- At 16:58:19 he proposed the car himself and offered more. When she agreed he described his vehicle, and at 17:01:20 he confirmed that his lights were on.
+- He stayed where he had parked until the arrest.
+- An intent that depends on a condition is probably still an intent (section 19.3). If he meant to go ahead should she prove real, that is enough.
+
+*For the defense*
+
+- He was wary from 15:56:50, eleven seconds after the hotel was named (section 20.1). He asked for pictures, and then for proof that they were real.
+- "Im a little nervous." "Can you walk me upstairs?"
+- About fourteen minutes on scene, with the room number in hand and the door said to be open, and he did not go to it (section 22.4, paragraph 16).
+- He says that there was no plan, that he suspected a scam, and that he was not looking for a meeting (section 19.2). Section 19.2 said how far that goes: it holds if it means that he had decided nothing, and not if it means that he had decided against.
+- In the court-martial, an offer made with no intention of going through with it is not the intent this charge requires (section 21.3).
+- A record of earlier occasions on which he arranged, drove and left of his own accord, if there is one (section 31).
+- The removal of the apps, and the letter's "prepare to leave" (sections 24 and 38.5). The order of the removal and the arrest is not known.
+
+*Assessment.* The defense's best ground on the facts. Its difficulty is the last four minutes: she agreed to come down, and he answered.
+
+**(d) Not his spouse, and wrongful**
+
+Not disputed. No justification or excuse has been suggested.
+
+**(e) Discredit to the service**
+
+*For the prosecution*
+
+- A noncommissioned officer, a hotel in the civilian community, and a police operation that DPS announced in a press release (section 22.4).
+- The fact-finder may infer discredit from the conduct, and the public need not have known (section 21.3, *Phillips*).
+- His letter says that taking company with escorts "may be prohibited activity for Active Duty Military," and he sent it to news organizations (section 40.1).
+
+*For the defense*
+
+- It is an element, to be proved beyond a reasonable doubt, and it cannot be conclusively presumed (*Phillips*).
+- How it applies in an attempt is a question for counsel (section 21.3).
+
+*Assessment.* Usually found on facts like these. A small point.
+
+### 41.4 Element 3: more than mere preparation
+
+**For the prosecution**
+
+- Travel to the meeting place is the usual substantial step (*Winckelmann*, *Hale*, section 20.3).
+- He did more than travel. He arrived, said so, received the room number, asked about cash, proposed the car, described his vehicle and confirmed his lights.
+- The step has to be strongly corroborative of a firm intent. The government will say that fifty minutes of driving and fourteen of arranging are that.
+
+**For the defense**
+
+- He did not leave the car or approach the room.
+- No money is shown. *Penaloza* held that arrival was not a substantial step where the accused had no means to pay. In *Byrd* a ride to the place of sale was not enough (section 20.3). Both depend on facts not yet known here.
+- April 30 has no step at all: no travel, and no meeting place given (section 37.4).
+
+**Assessment.** Strong for the prosecution on May 1. Not met on April 30.
+
+### 41.5 Element 4: tending to bring the offense about
+
+**For the prosecution**
+
+- He was at the hotel, in contact with her, and she had said that she was coming down to his car.
+- That no prostitute existed is not a defense. Where the conduct would have been the offense if the facts had been as he believed, impossibility does not excuse it (section 21.1).
+
+**For the defense**
+
+- Nothing separate from the third element. If he had no means to pay, the same argument applies here.
+
+**Assessment.** Follows the third element. Proved if that is.
+
+### 41.6 Outside the four elements
+
+| Point | For the prosecution | For the defense |
+|---|---|---|
+| The wording | Defects of drafting are cured by amendment, and the specification was to be amended | As preferred it says "solicit" and not "attempt," and the Manual says that soliciting is not an attempt (section 37.3). If the change came after referral and was a major one, it could not be made over his objection |
+| The dates | April 30 is evidence of what he intended on May 1 | April 30 cannot be the offense: no step, and an abandonment. A finding with that date excepted (section 37.4) |
+| The named act | The members may substitute "a sexual act" if the nature of the offense is unchanged | The proof on May 1 does not name oral sex. A difference that is material and prejudicial defeats the finding (section 37.4, *Teffeau*) |
+| Abandonment | On May 1 he stayed, and his own reasons include ones the rule excludes (section 24.2) | Sound for April 30 |
+| Entrapment | He opened both conversations. April 30, his admissions and the letter show predisposition | The room, the price and the second woman were the agent's. Weak (section 21.4) |
+| The same act charged twice | Specs 2 and 3 have different elements | If he were convicted of both, counsel could ask that they be treated as one for sentence, as an unreasonable multiplication of charges (*United States v. Quiroz*, 55 M.J. 334 (C.A.A.F. 2001)). For counsel |
+
+### 41.7 The elements side by side
+
+| Element | The prosecution's best | The defense's best | On what is known |
+|---|---|---|---|
+| 1. Overt act | The log, the drive, the arrest | None | Proved |
+| 2(a). A sexual act, and the one named | April 30 in the same conversation; the setting | No act named on May 1; the named act rests on the day he refused | Likely inferred. The named act is open |
+| 2(b). For money | "Cash right?"; "Ill give extra" | No price stated by him; no money recorded | Strong, subject to the property record |
+| 2(c). Firm, and held at the time | He proposed the car and described his vehicle | Wary for an hour; fourteen minutes without going to the room | Contestable |
+| 2(e). Discredit | NCO, civilian hotel, public operation | Must be proved | Usually found |
+| 3. More than preparation | Travel and arrival | *Penaloza* and *Byrd*, if the facts fit | Strong |
+| 4. Tendency | She was coming down | None separate | Proved with 3 |
+
+### 41.8 What his own statements do
+
+1. **Each statement that helps on Specs 1 and 2 helps the prosecution here.** That he texts numbers from adult ads, that he assumed she was an adult, that he has done this for years, and that he searches the photograph in every ad are all descriptions of a man arranging to pay for sex.
+2. **He has been candid about that, and the cost is therefore mostly paid.** The interview and the letter already say it. What dated records add is detail, and weight at sentencing.
+3. **The statements that help here cost him elsewhere.** "Giving money and leaving" denies the intent this charge needs, and it has her as one person on both days (section 8.2). "Not looking for a meeting" has to be squared with the messages at the hotel.
+4. **So the defense points above are for counsel.** Each comes from the sheet, the log, the property record or the agents. If he testifies, truthful answers about the money and the meeting are likely to close the gaps in the second element (section 21.5).
+
+### 41.9 What this changes
+
+1. **Nothing in the assessment of Spec 3.** It is the strongest charge, and the second element is the only one in real contest.
+2. **The order of the defense points is clearer.** First the wording and the amendment. Then April 30. Then the named act. Then the property record. Then firmness, which is the only one that turns on how the afternoon is read.
+3. **The property record matters to three elements at once:** the money, the substantial step and the tendency.
+4. **The docket detail is recorded.** Section 1 has a note on Spec 4.
+5. **For counsel, in addition to section 37.7:** the sheet as referred; the date of referral against the date of the amendment; the jail's property and money receipt; which act or acts the government will rely on.
+6. **Section 1 has been updated.**
