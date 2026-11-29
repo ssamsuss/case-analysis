@@ -2,11 +2,11 @@
 
 **Basis and limits.** Built from four sources: the defense slide deck ("Details for DFE with messages"), the Preliminary Hearing Officer (PHO) report of 10 Aug 2026, from section 22 on the government's 26-page evidence packet, which holds the complete undercover log, in section 37 the charge sheet as preferred on 24 June 2026, and in section 38 a photograph of a letter he wrote in jail in May 2026. Not reviewed: the interview video, the phone extraction, the ad, any forensic report. I am not a lawyer and this is not legal advice. Statements of law are my understanding, and defense counsel should confirm each one.
 
-**Updated 28 Nov 2026.** Later sections take further material in the order it was supplied. Section 8: the deck's timeline slide and one interview statement, as relayed and not as heard on the video. Section 9: the two-day timeline and the "Ok. Where at?" point. Section 10: the single account of May 1 the defense then put forward. Section 11: three further points, and whether the image search counts as a disclosure that she was an adult. Section 12: a college email posted on the profile, and how the undercover number appeared in the texting app. Section 13: his responses to points in this analysis, including that he had meant to block the number. Section 14: the provider's help pages, and the record of the habit. Section 15: his answers to the questions in 14.4, which reopen whether her conversation had been deleted. Section 16: his answers to the cross-examination questions in section 6. Section 17: his response on how this text is to be used, with each point sorted by the record that supports it. Section 18: whether hypnosis could be used to recover his memory. Section 19: four objections to this analysis, which lead to three corrections and a restatement of his account in his own terms. Section 20: a fifth point, on his nervousness at the hotel and what it shows about intent, with the reported cases found. Section 21: Spec 3 element by element, with what the government has to prove at a general court-martial and where its proof is strongest and weakest. Section 22: the evidence packet, read directly, with the DPS report, the vehicle inventory and the Army CID report set against the complete log. Section 23: the search for comparable cases, with the outcome of each and whether it was appealed. Section 24: whether the removal of the texting apps reads as abandonment or as destruction of evidence, with the rule, the cases and a correction to the account of one federal case. Section 25: what the texting account may show, what each finding would be worth depending on whether it comes through counsel or from a look of his own, and what follows if one message there differs from the log. Section 26: four statements about opening the account, tested against the fact that the seized phone has been in airplane mode since the interview, and the provider's stated limit of six months for message content on inactive accounts. Section 27: the reasons not to log in to the texting account, stated one by one and set against the risk that the messages are lost, with the new detail that a paid plan kept the number until 26 July 2026. Section 28: his replies to section 27, with three corrections to it, and what a login does and does not change. Section 29: his doubts about his two lawyers, what the advice to wait does and does not cover, and questions for each lawyer with answers that can be checked. Section 30: his clarification that his military counsel is not in doubt, what a government-funded examiner can and cannot get from the phone, and why a login is not a last resort. Section 31: what a record of arranging a meeting, driving to it and not meeting would be worth on each charge, and what it would cost. Section 32: his answer to the link drawn between "Cash right?" and the April 30 exchange about cash, an email from his military counsel that repeats in writing that he is not to investigate on his own, and one change to this analysis that follows from it. Section 33: his note that the email was the first he knew that the request for an examiner had been opposed, a clarification of what section 32 says about his testimony, and his claim that several conversations were running together on May 1, sorted into what the charges need and what the records would have to show. Section 34: a detail on each of the three things that his account asks a fact-finder to accept on his word: the list of numbers in the app and where he was when the messages were sent, the second photo, and what he did not tell the agents. Section 35: the treatment he has undertaken since the summer and his log of it: what the work is worth in each forum, how it can be used against him, who can be made to repeat what he says to each of the people helping him, what EMDR means for his testimony, and what the log needs before anyone but counsel sees it. Section 36: his statement that the recovery is for itself and is not meant for the case, and his decision not to give counsel the names of people who could speak for him at sentencing, tested against what a sentencing hearing decides on each possible finding, what such witnesses can do before a verdict, and what a refusal leaves behind. Section 37: the charge sheet as preferred, read directly, with what it settles about the wording of Specs 1 and 3, four suggested weaknesses in Spec 3, and whether dates given as "on or about" matter. Section 38: a letter he wrote in jail about three weeks after the arrest, read against the interview and the later accounts, what he said about the second photo on 28 Nov, and his reply on the words Spec 1 quotes. Section 1 gives the current position. Sections 2 to 7 have been revised where later material changes them.
+**Updated 29 Nov 2026.** Later sections take further material in the order it was supplied. Section 8: the deck's timeline slide and one interview statement, as relayed and not as heard on the video. Section 9: the two-day timeline and the "Ok. Where at?" point. Section 10: the single account of May 1 the defense then put forward. Section 11: three further points, and whether the image search counts as a disclosure that she was an adult. Section 12: a college email posted on the profile, and how the undercover number appeared in the texting app. Section 13: his responses to points in this analysis, including that he had meant to block the number. Section 14: the provider's help pages, and the record of the habit. Section 15: his answers to the questions in 14.4, which reopen whether her conversation had been deleted. Section 16: his answers to the cross-examination questions in section 6. Section 17: his response on how this text is to be used, with each point sorted by the record that supports it. Section 18: whether hypnosis could be used to recover his memory. Section 19: four objections to this analysis, which lead to three corrections and a restatement of his account in his own terms. Section 20: a fifth point, on his nervousness at the hotel and what it shows about intent, with the reported cases found. Section 21: Spec 3 element by element, with what the government has to prove at a general court-martial and where its proof is strongest and weakest. Section 22: the evidence packet, read directly, with the DPS report, the vehicle inventory and the Army CID report set against the complete log. Section 23: the search for comparable cases, with the outcome of each and whether it was appealed. Section 24: whether the removal of the texting apps reads as abandonment or as destruction of evidence, with the rule, the cases and a correction to the account of one federal case. Section 25: what the texting account may show, what each finding would be worth depending on whether it comes through counsel or from a look of his own, and what follows if one message there differs from the log. Section 26: four statements about opening the account, tested against the fact that the seized phone has been in airplane mode since the interview, and the provider's stated limit of six months for message content on inactive accounts. Section 27: the reasons not to log in to the texting account, stated one by one and set against the risk that the messages are lost, with the new detail that a paid plan kept the number until 26 July 2026. Section 28: his replies to section 27, with three corrections to it, and what a login does and does not change. Section 29: his doubts about his two lawyers, what the advice to wait does and does not cover, and questions for each lawyer with answers that can be checked. Section 30: his clarification that his military counsel is not in doubt, what a government-funded examiner can and cannot get from the phone, and why a login is not a last resort. Section 31: what a record of arranging a meeting, driving to it and not meeting would be worth on each charge, and what it would cost. Section 32: his answer to the link drawn between "Cash right?" and the April 30 exchange about cash, an email from his military counsel that repeats in writing that he is not to investigate on his own, and one change to this analysis that follows from it. Section 33: his note that the email was the first he knew that the request for an examiner had been opposed, a clarification of what section 32 says about his testimony, and his claim that several conversations were running together on May 1, sorted into what the charges need and what the records would have to show. Section 34: a detail on each of the three things that his account asks a fact-finder to accept on his word: the list of numbers in the app and where he was when the messages were sent, the second photo, and what he did not tell the agents. Section 35: the treatment he has undertaken since the summer and his log of it: what the work is worth in each forum, how it can be used against him, who can be made to repeat what he says to each of the people helping him, what EMDR means for his testimony, and what the log needs before anyone but counsel sees it. Section 36: his statement that the recovery is for itself and is not meant for the case, and his decision not to give counsel the names of people who could speak for him at sentencing, tested against what a sentencing hearing decides on each possible finding, what such witnesses can do before a verdict, and what a refusal leaves behind. Section 37: the charge sheet as preferred, read directly, with what it settles about the wording of Specs 1 and 3, four suggested weaknesses in Spec 3, and whether dates given as "on or about" matter. Section 38: a letter he wrote in jail about three weeks after the arrest, read against the interview and the later accounts, what he said about the second photo on 28 Nov, and his reply on the words Spec 1 quotes. Section 39: five reasons given for thinking that the letter works in his favor, with the strengths and weaknesses of each as a reason to bring it in or keep it out, and who controls whether it is admitted. Section 40: the letter line by line, as a prosecutor would take it. Section 1 gives the current position. Sections 2 to 7 have been revised where later material changes them.
 
 ## 1. Bottom line
 
-*Current as of section 38.*
+*Current as of section 40.*
 
 **The charges**
 
@@ -104,7 +104,7 @@ Each is possible. Needing all three is the difficulty. The first is the only poi
 
 **The charge sheet.** The sheet as preferred on 24 June 2026 has been read. Spec 3 covers both days and names oral sex, which only the April 30 exchange names. It is worded as a request and not as an attempt, and the amended wording is still unseen. Spec 1 quotes two messages, and "Yes" is not one of them. "On or about" makes the exact date unimportant. What has to be proved together, on May 1, is the belief, the intent and the act (section 37).
 
-**The jail letter.** About three weeks after the arrest he wrote to the Texas prosecutors, DPS, the press and others, asking for the charge to be dropped. The letter shows that he remembered the image search before he had seen any record of it, which answers the charge that the account was built from the records. It does not state what he believed on May 1. Its account of the first message and of the removal of the apps differs from the later ones, and what he meant by it is for counsel to hear. On the second photo, sections 19.2 and 34.3 stand (section 38).
+**The jail letter.** About three weeks after the arrest he wrote to the Texas prosecutors, DPS, the press and others, asking for the charge to be dropped. The letter shows that he remembered the image search before he had seen any record of it, which answers the charge that the account was built from the records. It does not state what he believed on May 1. Its account of the first message and of the removal of the apps differs from the later ones, and what he meant by it is for counsel to hear. On the second photo, sections 19.2 and 34.3 stand (section 38). He has since given five reasons for thinking that the letter helps him. The rule of completeness is as he states it, but it applies only if the government offers part of the letter, and the defense cannot offer it by choice. What helps him in the letter is proved elsewhere, and what hurts him is in the letter alone. It is a risk to prepare for and not an exhibit to seek (section 39). Section 40 goes through it line by line as a prosecutor would.
 
 **Urgent.** The provider says a number lapses after 30 days without use, and that message history may not survive long inactivity. Nearly seven months have passed. Counsel should be asked now whether the provider's records were preserved or obtained, by the defense or by the government (section 14.2). The provider's privacy policy, found since, gives six months for message content on inactive accounts. Counted from May 1, that ended about 1 November 2026. Counted from the lapse of the number, it ends about the end of November 2026. How the provider counts, and whether anything is left, is not known. He has since said that a paid plan kept the number until 26 July 2026. If the six months run from then, they end about 26 January 2027. The provider's wording leaves the earlier dates open (section 27.1). A request to preserve the account should go to counsel at once (section 26.4). The profile and the Google account's activity can also be lost or changed (sections 11.5 and 13.7). So can location data, which Google now keeps on the phone itself and deletes after three months by default (section 19.2).
 
@@ -5880,7 +5880,7 @@ Quotations are as I read them.
 2. **He could not have taken it from the records.** DPS had the phone. So the search was in his memory before he saw any record of it. That is the answer to "built afterwards from the phone records" (section 3, weakness 9).
 3. **The details match.** A named woman, 23, a college student. Section 12.1 made the same point about what he remembered of the profile, and this is a dated instance of it.
 4. **It says what "look at my phone" did not.** Section 16.5 said that the remark was not an account, because he did not say what the agents would find. Here he says it, and to the agency that held the phone.
-5. **It reached the Texas side.** Section 11.3 said that the search had not been put before anyone who decides. If the copies to the district attorney and to DPS were sent, the Texas prosecutors have had it since May. On what he says, nobody on the Army side received one. DPS described the operation as joint with the Army (section 22.4), so counsel should assume that the government may have a copy.
+5. **It reached the Texas side.** Section 11.3 said that the search had not been put before anyone who decides. If the copies to the district attorney and to DPS were sent, the Texas prosecutors have had it since May. On what he says, nobody on the Army side received one. DPS described the operation as joint with the Army (section 22.4), so counsel should assume that the government may have a copy. He has since said that there is no doubt the government has it (section 39).
 6. **A second detail matches a record.** "Already driving (food in car)" fits the stop for gas and food at 15:45 to 15:50, and the first message was sent at 15:49:15 (section 9.1). He wrote that without the timeline.
 7. **The limit, from section 13.2, is unchanged.** It was written after the arrest, when he had every reason to explain himself. It shows that he remembered the search. It does not show what he made of it, or that it was in his mind on May 1.
 
@@ -5937,7 +5937,7 @@ Quotations are as I read them.
 
 6. **The conditions.** He has to testify and be open to cross-examination on the letter. The letter has to be consistent with what he says. Parts that are not consistent do not come in for him under this rule (*United States v. Finch*, 79 M.J. 389 (C.A.A.F. 2020)), and the government can use them against him in any case.
 7. **So each new reading of the letter costs him.** Its worth to him is that it says, early, what he says now. Where his testimony departs from its words, on "wrong" or on "realizing," the letter stops supporting him on that point and starts to contradict him.
-8. **Completeness.** If the government offers one part, such as "I frequently met escorts," the defense may be able to bring in the rest, including the refusal and the search (M.R.E. 304(h), section 34.4). For counsel.
+8. **Completeness.** If the government offers one part, such as "I frequently met escorts," the defense may be able to bring in the rest, including the refusal and the search (M.R.E. 304(h), section 34.4). For counsel. Section 39.1 sets out who controls this.
 9. **Whether it counts as a plea discussion,** which would limit its use, is for each lawyer. A letter copied to news organizations is unlikely to.
 
 ### 38.8 What he said about the second photo on 28 Nov
@@ -6004,3 +6004,177 @@ Quotations are as I read them.
 8. **The reply on Spec 1 is for counsel,** with the limit in 38.9.
 9. **The letter names a private person and was sent to news organizations.** She has no part in this case (section 12.1). The photograph of it is not in this repository.
 10. **Section 1 has been updated.**
+
+## 39. Addendum 32, 29 Nov 2026: whether the letter should come in or be kept out
+
+**What this covers.** His reply to section 38, supplied on 29 Nov 2026, recorded as relayed. There is no doubt that the government has the letter. It is assumed that the letter works in his favor, for five reasons:
+
+1. The rules of evidence usually require the whole of a letter to be admitted, and not only the incriminating parts.
+2. It provides a foundation for pointing to innocence through the digital records.
+3. It hints at a potentially unethical practice by DPS, the use of a civilian's photograph in a prostitution sting.
+4. A jury reading it may ask why he would write to several agencies if he were guilty.
+5. It may read as soliciting sympathy.
+
+He asks for the strengths and weaknesses of each, as a reason to keep the letter out or to bring it in. He adds that his defense counsel has gone through the letter questioning each line as a prosecutor would. Section 40 does the same. Statements of law are my understanding, for counsel to confirm.
+
+**Short version**
+
+- He is right about the rule of completeness. He is not in control of it. It applies only if the government offers part of the letter first, and the government does not need the letter to prove anything.
+- The defense cannot put the letter in by its own choice. Offered by its author, it is hearsay.
+- What helps him in the letter can be proved without it: the refusal is in the log and the search is in the phone's records. What hurts him is in the letter alone: that he frequently met escorts, that he removed the messages, and that something of hers "was still open."
+- Of the five reasons, the first is neutral, the second and fourth are weak, and the third and fifth are reasons to keep the letter out.
+- The one real use is narrow. If he testifies and is accused of building his account from the records, the letter shows that he remembered the search before he saw them (section 38.7). Every line then becomes material for cross-examination (section 40).
+- So the letter is not something to bring in for its own sake. It is something to prepare for.
+
+### 39.1 Who decides whether it comes in
+
+| Route | Whose choice | What comes in | Limits |
+|---|---|---|---|
+| The government offers part of it in its own case | The government's | That part, as his own statement (section 38.6). The defense may then bring in the rest | The polygraph passage is removed for both sides (M.R.E. 707). The judge may exclude parts as unfairly prejudicial, or as other acts (M.R.E. 403 and 404(b)) |
+| The defense offers it, and he does not testify | Not open, as I understand it | Nothing | It is hearsay when offered by the person who wrote it. The exception for statements against interest reaches only the parts that incriminate him (M.R.E. 804(b)(3); *Williamson v. United States*, 512 U.S. 594 (1994)) |
+| He testifies | His, with counsel | The parts that match his testimony, to answer a charge that the account was built from the records (section 38.7) | The government may put any line to him in cross-examination, including the parts that do not match |
+
+1. **The rule he has in mind.** If the government introduces part of an admission, "the defense, by cross-examination or otherwise, may introduce the remaining portions of the statement" (M.R.E. 304(h), section 34.4). The general rule now reads: "If a party introduces all or part of a statement, an adverse party may require the introduction, at that time, of any other part ... that in fairness ought to be considered at the same time. The adverse party may do so over a hearsay objection" (M.R.E. 106, as a web search returns it). Texas has its own: where a party introduces part of a writing, "an adverse party may inquire into any other part on the same subject" (Texas Rule of Evidence 107).
+2. **The government decides whether to trigger it.** The log proves the messages. The phone proves the searches. For Spec 3 the government has his own texts. A prosecutor who offers one line of the letter gives him the refusal and the search in his own words, with no cross-examination. A prosecutor who knows the rule is more likely to hold the letter and use it only if he testifies.
+3. **Whether completeness applies when the letter is used only to cross-examine him** is for counsel.
+4. **So "bring in or keep out" is mostly not the defense's decision.** The decisions that are the defense's are whether he testifies, whether to rely on the letter if he does, and what to ask the judge to remove if the government offers any of it.
+
+### 39.2 The five reasons
+
+**1. The whole letter comes in, and not only the incriminating parts**
+
+- *Strength.* The rule is as he states it, in both forums (39.1).
+- *Weakness.* It depends on a step the government controls. "The whole letter" is also not all of it, because the polygraph passage comes out. And the whole letter includes the lines that hurt.
+- *Weakness.* The parts it would bring in for him are already available. The refusal is the government's own exhibit. The search is proved by the examiner (section 17.4).
+- *Assessment.* Neutral. It is a protection if the government offers part. It is not a reason to want the letter in.
+
+**2. A foundation for pointing to innocence through the digital records**
+
+- *Strength.* The letter says "this can be verified," and it was. It shows that the search was in his memory before he saw any record (section 38.2).
+- *Weakness.* The records need no foundation from him. They are proved by the examiner, and they would be admitted if the letter had never been written.
+- *Weakness.* The letter adds nothing to what the records show. They show a search. The letter shows that he remembered a search. Neither shows what he believed on May 1 (section 38.3).
+- *Assessment.* Weak as a reason to bring it in. Its value is the narrow one in section 38.7, and only if he testifies.
+
+**3. An unethical practice by DPS, using a civilian's photograph**
+
+- *Strength.* Where the ad's photograph came from is a real question, and section 22.4 asked it. If the ad used a real adult's picture, that supports the point that everything he was shown was an adult.
+- *Weakness.* It is not established. The DPS report says that troopers "were utilized for the pictures." Either the ad used a real person's photograph, or his search matched someone who looked like the person in it (sections 11.2 and 22.4). The letter asserts the first. It cannot prove it. The ad and the agents' evidence can.
+- *Weakness.* If it is true, it is not a defense to these charges. Misuse of her picture would be her complaint. As I understand it, arguments that the government's conduct was so improper as to bar a prosecution rarely succeed, and this conduct was not directed at him. For counsel.
+- *Weakness.* The letter does not make the accusation. It says only that the image "used by police" matched her.
+- *The cost.* The letter gives her full name, beside an escort advertisement, to thirteen recipients including news organizations. A prosecutor can say that the person who exposed her was him.
+- *Assessment.* A reason to ask for the ad in discovery (section 7). A reason to keep the letter out.
+
+**4. Why would a guilty man write to so many agencies?**
+
+- *Strength.* The intuition is real, and a Texas jury may feel it. He invited the people who held his phone to check it.
+- *Weakness.* The letter asks for something: that the charge be dropped, by a man in jail. That makes it advocacy, and a fact-finder weighs it as such.
+- *Weakness.* It ends by saying that indifference "compels" him to include the press. That reads as pressure.
+- *Weakness.* It denies only the charge about a minor. It admits the rest. On Spec 3 it is a man who did it, saying so.
+- *Weakness.* In the court-martial the members are officers and senior enlisted. A staff sergeant's letters to newspapers about a pending charge may not be read as he hopes.
+- *Weakness.* Courts tend to give little weight to protests of innocence as evidence of innocence, because the guilty protest too.
+- *Assessment.* Weak. Some force with a jury, less with a panel, and none on Spec 3.
+
+**5. It may read as soliciting sympathy**
+
+- *Strength.* The arrest at the point of a rifle, the first arrest, and "I take responsibility."
+- *Weakness.* Members and jurors are told to decide on the evidence. Sympathy is not a ground for a finding.
+- *Weakness.* The tone works against it: "(epic understatement)," "non-chalantly," "risk taker but not stupid," and the list in the fourth point.
+- *Weakness.* A plea for sympathy from a man asking for a charge to be dropped reads as an attempt to persuade.
+- *Where sympathy belongs.* At sentencing, if there is one. There he may speak for himself in an unsworn statement, on which he is not cross-examined (section 35.2). He does not need the letter for that.
+- *Assessment.* A reason to keep it out on the question of guilt.
+
+### 39.3 Keep out, or bring in
+
+1. **What helps him is elsewhere. What hurts him is only here.**
+
+   | In the letter | Also proved by | Only in the letter |
+   |---|---|---|
+   | The refusal | The log | |
+   | The search and its result | The phone's records | That he remembered it three weeks later |
+   | Food in the car | The timeline, if the records bear it out | |
+   | No condoms | The property record, if it says so | |
+   | "I frequently met escorts"; "took company with escorts" | | Yes |
+   | "It was still open so I messaged the wrong person" | | Yes |
+   | "After realizing texting wrong person, I removed messages" | | Yes |
+   | That he was told he had failed a polygraph | | Yes, and inadmissible |
+
+2. **So the defense should not seek to bring it in, and should not count on the government doing so.**
+3. **If the government offers part,** the defense invokes completeness for the refusal and the search, and asks the judge to remove the polygraph passage and to consider the lines about earlier occasions under M.R.E. 403 and 404(b).
+4. **If he testifies,** counsel weighs one use against the cost. The use is to answer "you built this from the records." The cost is section 40, line by line, and the points in section 38.5 where his testimony may depart from the letter's words.
+5. **If he does not testify,** the letter is most likely to stay out, unless the government chooses otherwise.
+6. **Texas.** The same analysis applies, with a rule of completeness that is at least as broad. Whether a letter to the district attorney asking that the charge be dropped has any other status there is for Texas counsel (section 38.7).
+7. **Nothing further should be written to an agency or to the press** without counsel seeing it first. Each such letter is another statement of his that the government may use (section 13.6).
+
+### 39.4 What this changes
+
+1. **Section 38.2 said that counsel should assume the government may have the letter.** He says there is no doubt that it has. Section 38 has a note.
+2. **Section 38.7 mentioned completeness in one line.** This section sets out who controls it.
+3. **The letter is a risk to manage and not an exhibit to seek.** Its one use for him depends on his testifying.
+4. **The question about the ad's photograph stands on its own,** as a matter for discovery.
+5. **Section 1 has been updated.**
+
+## 40. Addendum 33, 29 Nov 2026: the letter, line by line, as a prosecutor would take it
+
+**What this covers.** As relayed, his defense counsel went through the letter questioning each line as a prosecutor would. The example given: the letter says that he had no condoms, but the conduct charged does not call for one. This section does the same for every line. It is the part of the letter that a prosecutor adds. The questions are written as a prosecutor might put them. They are not my view of what happened. Where a record answers a question without his having to, the last column says so. No answer shapes are offered. Quotations from the letter are as I read them (section 38.1).
+
+**Short version**
+
+- Every line can be turned. The three that hold up best are the refusal, the search and the food in the car, and each of those is proved elsewhere.
+- The lines that cost most are the fourth, the fifth and the ninth: the earlier occasions, "still open," "removed messages," and "non-chalantly."
+- What the letter leaves out is as useful to a prosecutor as what it says.
+
+### 40.1 The lines
+
+| Line | As a prosecutor would take it | What a record offers in reply |
+|---|---|---|
+| The address line, and "Copy 13 of 13" | "You wrote to newspapers, to law firms and, as I read the line, to a publisher. Was this a request for justice or a campaign?" "Did your lawyer see it before it went?" | Nothing. Who was sent a copy is for the mail log |
+| "I respectfully request the charge ... be dropped" | "So this was written to get something. Everything in it was chosen for that." | Nothing |
+| 1. "I am not, nor possessed by any inclination to be a pedo" | "Nobody has charged you with being one. The charge is about what you did on May 1." If the defense offers his good character, the government may answer it (section 31.4) | The hearing officer found that his history was with adults, "not minors" (section 3) |
+| 2. "In clear text I refused to meet a minor" | "Three weeks later you still call her a minor. You do not write 'a woman I found out was 23.'" "And you leave out that the next day you drove to meet her." | The refusal is in the log, 37 seconds after the age (section 22.2) |
+| 3. The image "used by police": "I copied it and Google searched it and it matched" a named woman, "a 23 yr old college student" | "Why look her up at all, minutes after refusing her?" "You found a named woman in another state. So you knew the picture was not of the person in a hotel in Belton." "The next day you asked for a picture 'so I know real.' You did not believe the pictures." "You remembered her name for three weeks. You say you forgot in 23 hours why you had looked for it." | The search and the profile are in the phone's records, made before the arrest (section 13.2) |
+| 3. "As my phone was seized by DPS, this can be verified" | "Verified that you searched. Where does the phone show what you believed?" "You had taken the texting apps off that phone before they seized it." | He invited the check, and the record was there (section 38.2) |
+| 4. "I frequently met escorts and in many situations gave money without sexual favors" | "Frequently. So May 1 was what you do." "In many situations without. And in the others?" "On April 30 you asked for 'An amazing bj.' On May 1 you offered extra for the car. Which kind of situation was this?" | Nothing yet. The payment records cut both ways (section 38.6) |
+| 4. "Many escorts are: ... Daughters ... and trafficked" | "You knew that some of the women you paid were trafficked, and you went on paying." "Daughters. Whose, and how old?" | Nothing |
+| 5. "I texted multiple escorts" | "On the day in question you were looking to pay for sex. That is Spec 3." | The timeline's other recipients, if confirmed (section 9.1) |
+| 5. "because I looked up the number and image it was still open so I messaged the wrong person (epic understatement)" | "What was still open? Her ad? Her conversation?" "So her number and her picture were in front of you when you typed." "Who was the right person, and what did you send her?" "You find this funny?" | The examiner can say what was open on the phone (section 38.4) |
+| 5. "since I was already driving (food in car) I went to location provided" | "You went because you were already in the car? You said it was twenty minutes away. You arrived fifty minutes later, by way of a Walmart." "Nothing here about asking for pictures, about 'Cash right?' or about the extra." | The stop for gas and food at 15:45 to 15:50 matches (section 38.2) |
+| 5. "After realizing texting wrong person, I removed messages, and prepare to leave parking lot; removing means and condition to meet" | "What did you realize, and what told you?" "You removed the messages. You were getting rid of evidence." "At 17:01:20 you answered 'Ya' when she asked about your lights. When did you prepare to leave?" "'Means and condition.' Whose phrase is that?" | The arrest is recorded at 5:02 pm (section 22.6). The video will show the car |
+| 6. "staring down the barrel of a modified M4A1, my heart rate was 157" | "How do you know it was 157?" "You signed a waiver of your rights after that, and you answered questions." | A device's record, if there is one. The video |
+| 6. The polygraph: "which I failed according to the proctor" | This passage could not be put before a fact-finder by either side (M.R.E. 707). Outside court, he told the prosecutors and the press that he had been told he failed | None needed |
+| 6. "The proctor asked if I was under duress, I said yes; he changed questions to 'before today' were you ......." | "You said you were under duress. You did not ask to stop, and you did not ask for a lawyer." "You end the sentence with dots. What was the question, and what did you answer?" | The video, and the rights paperwork (section 22.7) |
+| 7. "This is a first arrest/offense (and last, so help me God)" | "The first time you were caught. Your fourth point says 'frequently.'" "You call it an offense, and you promise it is the last." | No earlier arrest, if his record confirms it |
+| 8. "I did not have condoms with me. I may have been a risk taker but not stupid" | His counsel's point. The conduct charged does not call for one: Specs 2 and 3 name oral sex, and on April 30 that is what he asked for. "A risk taker. Your word." "Not stupid: so when you meet escorts for sex, you bring them. How often is that?" | The packet records no condoms, and no cash either (section 22.5) |
+| 9. "I take responsibility for the situation as I non-chalantly took company with escorts" | "Nonchalantly. At 16:53:54 you wrote 'Im a little nervous.'" "You have since said it was a compulsion. Which was it?" "'Took company with.' You mean paid for sex." | The log has the nervousness (section 20.1) |
+| 9. "actions that may be prohibited activity for Active Duty Military" | "A staff sergeant does not know whether paying prostitutes is prohibited?" "You understood that it reflects on the Army." That is the terminal element of Spec 3 (section 37.2) | Nothing |
+| 10. "To verify claims in section 4 - review my cashapp history" | "On April 30 you asked 'Prefer cash or cashapp?' So the history is what you paid escorts." "A payment shows money sent. It does not show what it bought." "Thank you. We will." | Nothing until the records are read (section 38.10) |
+| The closing: indifference "compels the distro list to include the free, independent, and just Press Corps" | "Drop the charge or I go to the press. Is that what this says?" | Nothing |
+| The signature, with a master's degree | "You are an educated man who works with data. You are not someone who fails to read what is on a screen." | Nothing |
+
+### 40.2 What the letter leaves out
+
+A prosecutor will go through what a man listing ten reasons did not write.
+
+1. That he believed she was an adult (section 38.3).
+2. That he suspected a scam. Section 19.2 has that as one of the five parts of his account.
+3. That he was acting on a compulsion. The letter says "non-chalantly."
+4. What he told the agents. The letter describes the arrest and the polygraph, and says nothing of the interview or of the statement that DPS calls an admission (section 22.7).
+5. "Cash right?", the request to be walked upstairs, and the message about the car.
+6. That he did not know whose number it was. The letter says "the wrong person" and leaves the reader to work out the rest (section 38.5).
+
+Each omission has an ordinary explanation: one page, written by hand, in jail, with no records. The video and the records decide how much each is worth. The questions will still be asked.
+
+### 40.3 What holds up
+
+1. **The refusal.** The second line is true on the log, and no question about the letter changes that.
+2. **The search.** He said the phone would show it, and it did. The questions go to why he searched and what he made of it, and those were open before the letter (sections 11.2 and 13.2).
+3. **The food in the car.** A small detail, written without the timeline, that a record matches.
+4. **His counsel's example cuts one way only.** The absence of condoms says little about the act charged. It does not show the opposite.
+5. **All three of the lines that hold up are proved without the letter** (section 39.3).
+
+### 40.4 What this changes
+
+1. **The letter gives a prosecutor more questions than it gives him answers.** That supports the conclusion in section 39.3.
+2. **If he testifies, these are added to the questions in sections 6, 10.6, 11.6, 12.4 and 38.10.** His counsel has already begun this, which is the right preparation.
+3. **Three of the questions have no good answer on what is known:** what was "still open," what he realized in the car park, and why the letter does not say that he believed she was an adult. Counsel should hear his answer to each before anyone else does.
+4. **Two lines point to records worth having:** the pages open on the phone, and the source of the heart rate (section 38.10).
+5. **Section 1 has been updated.**
