@@ -1,12 +1,12 @@
 # United States v. SSG Saintloth: case feedback analysis
 
-**Basis and limits.** Built from four sources: the defense slide deck ("Details for DFE with messages"), the Preliminary Hearing Officer (PHO) report of 10 Aug 2026, from section 22 on the government's 26-page evidence packet, which holds the complete undercover log, in section 37 the charge sheet as preferred on 24 June 2026, and in section 38 a photograph of a letter he wrote in jail in May 2026. Not reviewed: the interview video, the phone extraction, the ad, any forensic report. I am not a lawyer and this is not legal advice. Statements of law are my understanding, and defense counsel should confirm each one.
+**Basis and limits.** Built from four sources: the defense slide deck ("Details for DFE with messages"), the Preliminary Hearing Officer (PHO) report of 10 Aug 2026, from section 22 on the government's 26-page evidence packet, which holds the complete undercover log, in section 37 the charge sheet as preferred on 24 June 2026, and in section 38 a photograph of a letter he wrote in jail in May 2026. Section 47 adds a county clerk's log, a location entry, a court exhibit index, a 36-page defense timeline and a rough draft transcript of the interview. Not reviewed: the interview video, the phone extraction, the ad, any forensic report. I am not a lawyer and this is not legal advice. Statements of law are my understanding, and defense counsel should confirm each one.
 
-**Updated 30 Nov 2026.** Later sections take further material in the order it was supplied. Section 8: the deck's timeline slide and one interview statement, as relayed and not as heard on the video. Section 9: the two-day timeline and the "Ok. Where at?" point. Section 10: the single account of May 1 the defense then put forward. Section 11: three further points, and whether the image search counts as a disclosure that she was an adult. Section 12: a college email posted on the profile, and how the undercover number appeared in the texting app. Section 13: his responses to points in this analysis, including that he had meant to block the number. Section 14: the provider's help pages, and the record of the habit. Section 15: his answers to the questions in 14.4, which reopen whether her conversation had been deleted. Section 16: his answers to the cross-examination questions in section 6. Section 17: his response on how this text is to be used, with each point sorted by the record that supports it. Section 18: whether hypnosis could be used to recover his memory. Section 19: four objections to this analysis, which lead to three corrections and a restatement of his account in his own terms. Section 20: a fifth point, on his nervousness at the hotel and what it shows about intent, with the reported cases found. Section 21: Spec 3 element by element, with what the government has to prove at a general court-martial and where its proof is strongest and weakest. Section 22: the evidence packet, read directly, with the DPS report, the vehicle inventory and the Army CID report set against the complete log. Section 23: the search for comparable cases, with the outcome of each and whether it was appealed. Section 24: whether the removal of the texting apps reads as abandonment or as destruction of evidence, with the rule, the cases and a correction to the account of one federal case. Section 25: what the texting account may show, what each finding would be worth depending on whether it comes through counsel or from a look of his own, and what follows if one message there differs from the log. Section 26: four statements about opening the account, tested against the fact that the seized phone has been in airplane mode since the interview, and the provider's stated limit of six months for message content on inactive accounts. Section 27: the reasons not to log in to the texting account, stated one by one and set against the risk that the messages are lost, with the new detail that a paid plan kept the number until 26 July 2026. Section 28: his replies to section 27, with three corrections to it, and what a login does and does not change. Section 29: his doubts about his two lawyers, what the advice to wait does and does not cover, and questions for each lawyer with answers that can be checked. Section 30: his clarification that his military counsel is not in doubt, what a government-funded examiner can and cannot get from the phone, and why a login is not a last resort. Section 31: what a record of arranging a meeting, driving to it and not meeting would be worth on each charge, and what it would cost. Section 32: his answer to the link drawn between "Cash right?" and the April 30 exchange about cash, an email from his military counsel that repeats in writing that he is not to investigate on his own, and one change to this analysis that follows from it. Section 33: his note that the email was the first he knew that the request for an examiner had been opposed, a clarification of what section 32 says about his testimony, and his claim that several conversations were running together on May 1, sorted into what the charges need and what the records would have to show. Section 34: a detail on each of the three things that his account asks a fact-finder to accept on his word: the list of numbers in the app and where he was when the messages were sent, the second photo, and what he did not tell the agents. Section 35: the treatment he has undertaken since the summer and his log of it: what the work is worth in each forum, how it can be used against him, who can be made to repeat what he says to each of the people helping him, what EMDR means for his testimony, and what the log needs before anyone but counsel sees it. Section 36: his statement that the recovery is for itself and is not meant for the case, and his decision not to give counsel the names of people who could speak for him at sentencing, tested against what a sentencing hearing decides on each possible finding, what such witnesses can do before a verdict, and what a refusal leaves behind. Section 37: the charge sheet as preferred, read directly, with what it settles about the wording of Specs 1 and 3, four suggested weaknesses in Spec 3, and whether dates given as "on or about" matter. Section 38: a letter he wrote in jail about three weeks after the arrest, read against the interview and the later accounts, what he said about the second photo on 28 Nov, and his reply on the words Spec 1 quotes. Section 39: five reasons given for thinking that the letter works in his favor, with the strengths and weaknesses of each as a reason to bring it in or keep it out, and who controls whether it is admitted. Section 40: the letter line by line, as a prosecutor would take it. Section 41: Spec 3 set against the four elements of an attempt, with what there is for the prosecution and for the defense under each, and the detail that the public docket lists three specifications under Article 80. Section 42: the docket entry, with a motions session on 8 December 2026 and a trial date of 8 March 2027, and what to ask counsel before the first. Section 43: Specs 1 and 2 set against the four elements in the same way, with the belief about her age treated as the part both share. Section 44: why the search and the other recipients rank where they do, with his replies on the profile and the text, on familiarity in memory, on a woman who travels to work and on messaging without intent, two corrections that follow, and the habit of searching. Section 45: what the defense may be missing, with the examiner first and six matters not yet covered in this form. Section 46: the unsettled factors set out as a matrix, with what each would do to each specification, the combinations of findings and the vote, and rules for any simulation. Section 1 gives the current position. Sections 2 to 7 have been revised where later material changes them.
+**Updated 16 Dec 2026.** Later sections take further material in the order it was supplied. Section 8: the deck's timeline slide and one interview statement, as relayed and not as heard on the video. Section 9: the two-day timeline and the "Ok. Where at?" point. Section 10: the single account of May 1 the defense then put forward. Section 11: three further points, and whether the image search counts as a disclosure that she was an adult. Section 12: a college email posted on the profile, and how the undercover number appeared in the texting app. Section 13: his responses to points in this analysis, including that he had meant to block the number. Section 14: the provider's help pages, and the record of the habit. Section 15: his answers to the questions in 14.4, which reopen whether her conversation had been deleted. Section 16: his answers to the cross-examination questions in section 6. Section 17: his response on how this text is to be used, with each point sorted by the record that supports it. Section 18: whether hypnosis could be used to recover his memory. Section 19: four objections to this analysis, which lead to three corrections and a restatement of his account in his own terms. Section 20: a fifth point, on his nervousness at the hotel and what it shows about intent, with the reported cases found. Section 21: Spec 3 element by element, with what the government has to prove at a general court-martial and where its proof is strongest and weakest. Section 22: the evidence packet, read directly, with the DPS report, the vehicle inventory and the Army CID report set against the complete log. Section 23: the search for comparable cases, with the outcome of each and whether it was appealed. Section 24: whether the removal of the texting apps reads as abandonment or as destruction of evidence, with the rule, the cases and a correction to the account of one federal case. Section 25: what the texting account may show, what each finding would be worth depending on whether it comes through counsel or from a look of his own, and what follows if one message there differs from the log. Section 26: four statements about opening the account, tested against the fact that the seized phone has been in airplane mode since the interview, and the provider's stated limit of six months for message content on inactive accounts. Section 27: the reasons not to log in to the texting account, stated one by one and set against the risk that the messages are lost, with the new detail that a paid plan kept the number until 26 July 2026. Section 28: his replies to section 27, with three corrections to it, and what a login does and does not change. Section 29: his doubts about his two lawyers, what the advice to wait does and does not cover, and questions for each lawyer with answers that can be checked. Section 30: his clarification that his military counsel is not in doubt, what a government-funded examiner can and cannot get from the phone, and why a login is not a last resort. Section 31: what a record of arranging a meeting, driving to it and not meeting would be worth on each charge, and what it would cost. Section 32: his answer to the link drawn between "Cash right?" and the April 30 exchange about cash, an email from his military counsel that repeats in writing that he is not to investigate on his own, and one change to this analysis that follows from it. Section 33: his note that the email was the first he knew that the request for an examiner had been opposed, a clarification of what section 32 says about his testimony, and his claim that several conversations were running together on May 1, sorted into what the charges need and what the records would have to show. Section 34: a detail on each of the three things that his account asks a fact-finder to accept on his word: the list of numbers in the app and where he was when the messages were sent, the second photo, and what he did not tell the agents. Section 35: the treatment he has undertaken since the summer and his log of it: what the work is worth in each forum, how it can be used against him, who can be made to repeat what he says to each of the people helping him, what EMDR means for his testimony, and what the log needs before anyone but counsel sees it. Section 36: his statement that the recovery is for itself and is not meant for the case, and his decision not to give counsel the names of people who could speak for him at sentencing, tested against what a sentencing hearing decides on each possible finding, what such witnesses can do before a verdict, and what a refusal leaves behind. Section 37: the charge sheet as preferred, read directly, with what it settles about the wording of Specs 1 and 3, four suggested weaknesses in Spec 3, and whether dates given as "on or about" matter. Section 38: a letter he wrote in jail about three weeks after the arrest, read against the interview and the later accounts, what he said about the second photo on 28 Nov, and his reply on the words Spec 1 quotes. Section 39: five reasons given for thinking that the letter works in his favor, with the strengths and weaknesses of each as a reason to bring it in or keep it out, and who controls whether it is admitted. Section 40: the letter line by line, as a prosecutor would take it. Section 41: Spec 3 set against the four elements of an attempt, with what there is for the prosecution and for the defense under each, and the detail that the public docket lists three specifications under Article 80. Section 42: the docket entry, with a motions session on 8 December 2026 and a trial date of 8 March 2027, and what to ask counsel before the first. Section 43: Specs 1 and 2 set against the four elements in the same way, with the belief about her age treated as the part both share. Section 44: why the search and the other recipients rank where they do, with his replies on the profile and the text, on familiarity in memory, on a woman who travels to work and on messaging without intent, two corrections that follow, and the habit of searching. Section 45: what the defense may be missing, with the examiner first and six matters not yet covered in this form. Section 46: the unsettled factors set out as a matrix, with what each would do to each specification, the combinations of findings and the vote, and rules for any simulation. Section 47: one timetable for the whole case, from an earlier occasion in 2025 to the dates ahead, with the interview by minutes into the recording, the session of 8 December and the advertisement he disputes. Section 1 gives the current position. Sections 2 to 7 have been revised where later material changes them.
 
 ## 1. Bottom line
 
-*Current as of section 46.*
+*Current as of section 47.*
 
 **The charges**
 
@@ -22,7 +22,7 @@ He says that more than one thing was true at once, and that forcing one answer o
 - **What he did have.** A routine: numbers from adult ads, the same opening lines, the location and the photos checked, the app installed and removed (section 17.3). A suspicion that this contact was a scam, from an earlier experience at the same hotel. An urge he describes as compulsive, which took him there anyway.
 - **What he does not know.** How her number came to get the message. He thinks it more likely that he answered her ad again, or sent the same line to several recent conversations, than that he opened one wrong conversation. Whether he had deleted her conversation. What was on the screen when he typed.
 - **April 30.** Told she would be 16 in June, he refused within 37 seconds. He searched the ad's photo and found an adult's profile (sections 12.1 and 13.3). He meant to block her number (section 13.5).
-- **The interview.** What he told the agents was a tidy, general version of an afternoon that had no single explanation. He says he told them to look at his phone (sections 16.5 and 19.2).
+- **The interview.** What he told the agents was a tidy, general version of an afternoon that had no single explanation. He says he told them to look at his phone (sections 16.5 and 19.2). A later note: a rough draft transcript has no such phrase, and has him declining consent to copy the phone (section 47.5).
 
 **What supports it**
 
@@ -114,6 +114,8 @@ Each is possible. Needing all three is the difficulty. The first is the only poi
 
 **The docket, and two dates.** The case has been referred to a general court-martial on three specifications under Article 80. A session for motions is set for 8 December 2026, and the trial for 8 to 12 March 2027, before an enlisted panel. Most of what this analysis marks "for counsel" is decided at a session of that kind, and some motions are lost if they are not raised in time. The first thing to ask counsel is what has been filed (section 42).
 
+**The timetable.** Section 47 puts every dated event in one place and marks each as a record, as relayed, or as disputed. Three things are new. A rough draft transcript of the interview has been read: on it he speaks of her as the person he had refused the day before, the words "minor" and "underage" are first the interviewer's, and he denies intending a sexual act at least four times. Until the video is checked, the interview weighs for the government on what he believed and for him on the act. At the session on 8 December a page of two advertisements from the DPS operational plan was put before the judge, by the defense, to argue that it induced him. He says that he never saw either, and that what he answered showed the image he searched on 30 April. That image is recorded, so the point can be tested from the phone before trial. And Texas charged him formally on 17 June 2026, with a hearing set for 3 February 2027. No ruling from the session is known (section 47).
+
 **Urgent.** The provider says a number lapses after 30 days without use, and that message history may not survive long inactivity. Nearly seven months have passed. Counsel should be asked now whether the provider's records were preserved or obtained, by the defense or by the government (section 14.2). The provider's privacy policy, found since, gives six months for message content on inactive accounts. Counted from May 1, that ended about 1 November 2026. Counted from the lapse of the number, it ends about the end of November 2026. How the provider counts, and whether anything is left, is not known. He has since said that a paid plan kept the number until 26 July 2026. If the six months run from then, they end about 26 January 2027. The provider's wording leaves the earlier dates open (section 27.1). A request to preserve the account should go to counsel at once (section 26.4). The profile and the Google account's activity can also be lost or changed (sections 11.5 and 13.7). So can location data, which Google now keeps on the phone itself and deletes after three months by default (section 19.2).
 
 **Hypnosis.** He has asked whether a hypnotherapist could help him recall the events. A court could not refuse to hear him for that reason alone. But hypnosis does not make recall more accurate, it would open his testimony about what he believed to a new attack, and it cannot be undone. He should have no session about these events before counsel has advised (section 18). He has since said that its purpose would be to show honesty. It would show sincerity, which nobody would doubt, and not accuracy (section 19.4).
@@ -132,7 +134,7 @@ Each is possible. Needing all three is the difficulty. The first is the only poi
 
 ### Weaknesses
 
-1. **No ad in the evidence packet.** The government told the PHO he answered an ad for an underage child. The PHO rejected that for lack of evidence and found he did not know the age until told. I have now read the packet, and it has no ad (section 22.1).
+1. **No ad in the evidence packet.** The government told the PHO he answered an ad for an underage child. The PHO rejected that for lack of evidence and found he did not know the age until told. I have now read the packet, and it has no ad (section 22.1). A later note: on 8 December a page of two advertisements from the DPS operational plan was put before the judge. He says that neither is the one he answered (section 47.7).
 2. **Nothing about age on May 1.** The UC never re-confirmed age in the conversation that matters. The PHO found only that he "had reason to believe" she was 15, which is a probable-cause finding and not proof beyond a reasonable doubt of actual belief.
 3. **The April 30 refusal is the government's own exhibit.** It was immediate and moral. The PHO's word "hesitated" undersells it.
 4. **On May 1 the explicit words are the UC's.** His are "Yes," "Just you….then both" and "carplay." "An amazing bj" predates the age disclosure. Spec 1 (indecent language) depends on reading short replies in context.
@@ -344,6 +346,7 @@ Each entry gives the question, an honest shape for the answer, the prosecutor's 
 25. **Ask counsel this week about the session on 8 December.** Which motions have been filed and the date for any more; whether he has been arraigned; what the three specifications say as referred; whether the examiner and the provider's records are settled; and whether he has to attend (section 42.5).
 26. **Take the eight questions in section 45.10 to counsel.** The examiner, the number of ads that carried her number, written standards for the operation, the other arrests, a plea to Spec 3 alone, the forum, an evaluation, and the video.
 27. **Show counsel the matrix in section 46, and ask two things.** Whether the order of work it gives is hers: the video, the examiner, the sheet as referred and the property record, then the instruction on belief and the decision about testifying. And whether any rehearsal or simulation should be done, by whom, and with what material. Nothing from the case should be put into an outside service before she has answered.
+28. **Take the timetable in section 47 to counsel, with seven requests.** A verified transcript of the interview with the speakers named. The slide file of the advertisements in its original form, and the source of each photograph. A dated export of his Google activity for 30 April, made by counsel or the examiner. Whether anything filed states as fact that he saw the advertisement. The rulings from 8 December. Whether the other conversations of 1 May, and the possibility of a deleted thread, change the decision on preserving the texting account. And what the Texas court's file holds, including the letter logged on 28 May. He should watch the interview with counsel before he repeats any of the three points on which his account and the draft differ (section 47.9).
 
 ## 8. Addendum, 21 Nov 2026: timeline, interview statement, and the contradiction point
 
@@ -484,7 +487,7 @@ The interview adds a seventh: I knew who she was, felt sorry for her, and though
 
 ## 9. Addendum 2, 21 Nov 2026: the two-day timeline and "Ok. Where at?"
 
-**What this covers.** The two timeline images supplied after section 8 (April 30, items 1 to 9; May 1, items 10 to 27), and the defense position that "Ok. Where at?" answered "we have a room" and did not accept an offer.
+**What this covers.** The two timeline images supplied after section 8 (April 30, items 1 to 9; May 1, items 10 to 27), and the defense position that "Ok. Where at?" answered "we have a room" and did not accept an offer. Section 47 has since set out one timetable for the whole case.
 
 **Short version**
 
@@ -1674,7 +1677,7 @@ No answer was given. His answers to questions 8 and 9 make this one harder (16.4
 
 **"Look at my phone"**
 
-1. **If it is on the video, it is worth having.** A man who tells the agents to look at his phone is not behaving like a man who thinks it will convict him. The record of the search and the profile could be reached from it.
+1. **If it is on the video, it is worth having.** A man who tells the agents to look at his phone is not behaving like a man who thinks it will convict him. The record of the search and the profile could be reached from it. A later note: the rough draft transcript has no such phrase. At the one point where the phone is discussed, he declines consent to copy it and declines to give the passcode (section 47.5). The video, and the body camera from the arrest, are still the test.
 2. **It has an obvious answer.** He had removed the texting apps from that phone at 17:02. The prosecutor will say that he invited them to look once the conversations were off it.
 3. **It is not an account.** Asked what had happened, he sent them to the phone. As relayed, he did not say what they would find.
 4. **What to look for on the video:** the exact words, the question that drew them, whether he said what the phone would show, and whether he consented to a search. If he consented, the government has an extraction, and counsel should have it (section 14.2). He has since said that he put the phone in airplane mode at an official's request after the interview (section 26.1).
@@ -2180,7 +2183,7 @@ As relayed, several officers had this log, and the reading that he had said yes 
 
 1. **It is new to this analysis.** I had recorded only that the address made him suspect a scam (slide 7, as I noted it).
 2. **It fits the log.** "Lol ok." was sent eleven seconds after she named the hotel. He tried the car park next door, asked to be walked upstairs, and then asked her to come to the car.
-3. **It can be checked:** messages, a payment and location data from the earlier occasion.
+3. **It can be checked:** messages, a payment and location data from the earlier occasion. A later note: a location entry for 10 October 2025 has been seen. It puts his phone at the same exit for 26 minutes, under a place name that Google suggested and he did not confirm (section 47.2).
 4. **It dates the suspicion.** It began when she named the hotel, at 15:56:39. The messages before that were sent without it.
 5. **It costs something.** It is another occasion (section 14.3, point 8). It sharpens the question of why he went, to which compulsion is his answer. And slide 8 describes his search that afternoon as one for signs of a sting. A sting is the police, and a scam is not (section 10.3).
 
@@ -2632,7 +2635,7 @@ In an attempt the second list is not a list of things that happened. It is what 
 The elements of the first two are as the service courts state them in *Fulsom* and *Ozbirn* (section 20.4). Section 11.3 sets out why a belief about her age is required when no real child was involved.
 
 1. **"Sexual act" has the same definition in Spec 2.** So the first weak point in 21.3 applies there as well. The government has to show that he intended an act within the definition, with someone he believed was under 16, and on May 1 he named none. The point about the interview statement applies there too.
-2. **Spec 4** is the one the hearing officer found unsupported (section 1).
+2. **Spec 4** is the one the hearing officer found unsupported (section 1). A later correction: as relayed, his defense counsel raised the error with the prosecutor after asking him whether he was married, and the report recorded that the specification should be removed (section 47.6).
 3. **Spec 2 and Spec 3 rest on the same intended meeting.** If he were found guilty of both, whether they should be treated as one for sentencing is a motion for counsel to consider.
 
 **What Spec 3 alone would carry**
@@ -4370,7 +4373,7 @@ These go to the lawyers in writing, with a day named for the answers. What comes
 
 **To the Texas firm**
 
-1. Has he been indicted? If not, has the time in art. 32.01 run, and what is the reason for not raising it?
+1. Has he been indicted? If not, has the time in art. 32.01 run, and what is the reason for not raising it? A later note: the clerk's log shows the case filed by indictment or information on 17 June 2026 (section 47.6).
 2. Who asked for each of the four resets, and why? The court's record should show it.
 3. Has the phone's data been copied, when, and by whom? Can the defense have a copy now?
 4. Will the firm send the provider a letter to preserve the account this week? Yes or no.
@@ -6428,7 +6431,7 @@ Not disputed. No justification or excuse has been suggested.
 
 ### 42.3 The session on 8 December
 
-1. **What it is.** A hearing before the military judge without the members (Article 39(a)). Motions are argued and decided there. An arraignment, if there has not been one, is held at such a session.
+1. **What it is.** A hearing before the military judge without the members (Article 39(a)). Motions are argued and decided there. An arraignment, if there has not been one, is held at such a session. Section 47.7 records what happened at it, as relayed.
 2. **What can be decided at it.** Each of these has been raised in this analysis as a matter for counsel.
 
    | Matter | Section |
@@ -7148,3 +7151,276 @@ The ranges are as secondary sources give them (section 35.2), and each is for on
 3. **The order of work is confirmed:** the video; the examiner; the sheet as referred and the property record; then the instruction on belief and the decision about testifying, which can wait for the first two.
 4. **The reach of the ruling on the examiner is stated:** it bears on whether he has to testify, and through that on Spec 3.
 5. **Section 1 has been updated, and section 7 has a new item, 27.**
+
+## 47. Addendum 40, 16 Dec 2026: one timetable of events, with the session of 8 December and the disputed advertisement
+
+**What this covers.** One timetable for the whole case, from the earlier occasion in 2025 to the dates ahead. It draws on what earlier sections hold and on six things supplied between 30 Nov and 16 Dec 2026: a 36-page defense timeline; a location entry from his Google account for 10 October 2025; the Bell County clerk's log of filings; a photograph of the court's exhibit index for the session of 8 December; a rough draft transcript of the interview of 1 May; and what was relayed about that session and about counsel's emails after it.
+
+I have not seen the interview video, the motions or the responses, any ruling, the page of advertisements put before the judge, or the DPS operational plan it came from. The transcript is a rough draft with no speaker labels. I assigned speakers from context, and the video governs. Statements of law are my understanding, for counsel to confirm.
+
+Left out on purpose: the names and numbers of third parties, what any inquiry has found about the woman on the profile, and personal matters that are not events in the case.
+
+**Short version**
+
+- The acts of 30 April and 1 May are fixed to the second by the undercover log. Nothing supplied since has changed a time in it.
+- Three things are new in the record: his phone was at the same exit on 10 October 2025; Texas charged him formally on 17 June 2026 and has a hearing on 3 February 2027; and a letter from him has been in the Texas court's file since 28 May 2026.
+- The interview is now partly known. On the draft he speaks of the person as the one he refused the day before. The words "minor" and "underage" are first the interviewer's. He denies intending a sexual act at least four times. The draft has no mention of a wrong number, a scam, an image search or "look at my phone."
+- At the session on 8 December a page of two advertisements from the DPS operational plan was put before the judge, by the defense, in support of an argument that the advertisement induced him. He says that he never saw either advertisement, and that he said so at counsel's table before it was read.
+- The advertisement is now the most important open record. The image he searched on 30 April is recorded in his Google activity. Whether that image is in the advertisement the government produced is a question the phone can answer.
+- No ruling from the session is known. Counsel expects a second session.
+
+### 47.1 How to read the tables
+
+Times are local. Each row gives its source and how far it can be relied on.
+
+| Label | Meaning |
+|---|---|
+| Log | The undercover log in the government's packet (section 22.2). Times to the second |
+| Record | Another document I have read: the clerk's log, the exhibit index, the charge sheet, the packet, a Google entry |
+| Timeline | The defense timeline, where the entry is backed by a screenshot or a receipt |
+| Timeline, assumed | The defense timeline's grey or starred entries, which wait on the phone examination |
+| Draft | The rough draft transcript of the interview. Times are minutes into the recording, not clock times |
+| Relayed | Told to me, and not seen in a document |
+| Disputed | The parties, or two of his own statements, differ. Section 47.9 lists these |
+
+### 47.2 Before the charged days
+
+| When | Event | Source |
+|---|---|---|
+| October 2024 | By his later account, the period in which the habit began | Relayed, from his email of 28 Sep 2026 |
+| Fri 10 Oct 2025, 20:43 to 21:09 | His phone is at the exit on I-35 in Belton that also serves the hotel. The place name is one Google suggested, a convenience store, shown with a question mark and not confirmed by him. The entry before it shows 0.2 miles in 2 hours 56 minutes, so the trip there is not recorded | Record. I could not confirm how far the store is from the hotel |
+| Fri 10 Oct 2025, 21:09 to 21:31 | A drive of 12 miles in 21 minutes | Record |
+| The same evening | By his account, he had been cheated at the same hotel by someone who never appeared, and spent 40 minutes to an hour there | Relayed. The record shows 26 minutes. Disputed |
+
+### 47.3 Thursday 30 April 2026
+
+| Time | Event | Source |
+|---|---|---|
+| 12:22 | A message to another number | Timeline |
+| 15:17 | In a thread with a second number he writes that he is barely awake and needs a nap before a presentation at 7:15 pm, "if not today definitely tomorrow" | Timeline |
+| 16:20 or 16:26 | The texting app is installed | Timeline. The slide gives 16:20 and the Play Store record 16:26 |
+| 16:33:25 | His first message to the undercover number. He offers to come, or to send a car, and writes "Im looking for 30 minutes or 1hr" | Log |
+| 16:35:03 to 16:39:32 | Asked what he is looking for, he names oral sex. The agent writes "50." He asks "Prefer cash or cashapp?" and then "Im ready now. Which hotel?" | Log |
+| 16:40:09 | Agent: "i will be 16 in june is that ok" | Log |
+| 16:40:46 | "No. Find a different way of life please" | Log. Thirty-seven seconds later |
+| 16:42:25 | "Not in rude way." | Log |
+| 16:43:04 | Agent: "k i get it." The conversation ends | Log |
+| 16:54 to 16:58 | A reverse image search, and views of the profile of an adult woman in another state | Record: the Google activity screenshot in the deck (section 12.1) |
+| 18:29 | Coursework submitted | Timeline |
+| 19:13 | His presentation, by video call | Timeline |
+| Until 22:10 | Phone off | Timeline, assumed |
+
+### 47.4 Friday 1 May 2026, to the arrest
+
+| Time | Event | Source |
+|---|---|---|
+| 13:11 | The texting app is reinstalled | Timeline, assumed |
+| 13:48 | A message to another number | Timeline, assumed |
+| 14:01 to 14:04 | Searches in the Play Store for other second-number apps and one legal-help app. A purchase of a plan is started and cancelled | Timeline |
+| 14:06 | A message to a second number | Timeline, assumed |
+| 14:21 | A Maps search for an address in Austin | Timeline |
+| 14:30, and 14:58 to 14:59 | Searches for hotels | Timeline |
+| 14:59, 15:18 and 15:30 | Messages to three more numbers | Timeline, assumed |
+| 15:19 | He looks up a phone number and views a tire shop | Timeline |
+| 15:45 to 15:50 | A stop for gas and food | Timeline |
+| 15:49:15 | "Are you still around?" to the undercover number | Log |
+| 15:50:52 to 15:53:32 | The agent answers yes. He offers to send a car. The agent says she is working with another girl, that they have a room, and "2 for 1 tonight 100" | Log |
+| 15:53:50 | "Ok. Where st?" | Log |
+| 15:54:04 to 15:56:39 | The agent says Belton. He asks whether that is like Temple or Killeen. The agent names the hotel | Log |
+| 15:56:50 | "Lol ok." | Log |
+| 15:57 | He searches for the hotel | Timeline |
+| 15:58:25 | "Its 20 min away from me" | Log |
+| 15:58:57 | Agent: "ok u gonna cum" | Log |
+| 15:59:19 | Agent: "on both of us lol" | Log |
+| 15:59:21 | "Yes" | Log. Two seconds after the second line and 24 after the first. The reading is disputed (section 19.1) |
+| 15:59:48 | Agent: "yummy" | Log |
+| 16:00 | A text reminding him of a tire appointment at 08:30 the next morning | Timeline |
+| 16:00:22 | "Just you....then both" | Log. Quoted in Spec 1 |
+| 16:00:42 | Agent: "both if u want" | Log |
+| 16:01:35 to 16:03:37 | He asks for pictures. A first photo arrives. "Im convinced lol" | Log |
+| 16:09:41 | Agent: "let me know when u pull up ill give u room" | Log |
+| 16:11:01 | "Ok. Send a pic with peace sign so I know real" | Log |
+| 16:11:48 | A second photo arrives | Log |
+| 16:13 to 16:23 | A store in Harker Heights, paid by card. A cash withdrawal of about 250 dollars, with a bank alert at 16:20 | Timeline. The purpose is disputed |
+| 16:15:39 | "Awesome" | Log |
+| 16:23 | A text from an unknown number | Timeline, assumed |
+| 16:40:46 and 16:42:45 | Agent: "u getting close." He answers "Yes" | Log |
+| 16:48:28 | "I'm here." A photo of the room door arrives at 16:48:45 | Log |
+| 16:49 | He tries to park at the hotel next door | Timeline, which labels the entry "scam" |
+| 16:50:47 to 16:51:25 | "Ok." "Cash right?" Agent: "yes" | Log |
+| 16:53:54 | "Im a little nervous" | Log |
+| 16:56:05 | "Can you walk me upstairs?" | Log. Relayed: sent from the car, as a test for a scam |
+| 16:56:41 | Agent: "u being silly the door is open" | Log |
+| 16:58:19 | "I have tinted wndows if you can carplay. Ill give extra" | Log. Quoted in Spec 1 |
+| 16:58:57 | Agent: "ok will be down what car u in" | Log |
+| 16:59:33 | "Black suv" | Log |
+| 17:00:23 | Agent: "we look out the window are yur lights on" | Log |
+| 17:01:11 | Agent: "hello" | Log |
+| 17:01:20 | "Ya." His last message | Log |
+| 17:02 | The texting apps are removed, by his timeline. The arrest, by the jail card. He was arrested where he was parked and had not gone up | Timeline; Record. Which came first is disputed (section 22.6) |
+| 17:03:04 and 17:03:24 | A further message and a voice call from the agent | Log |
+| That evening | The interview at the DPS office in Belton (47.5). The phone is seized and put into airplane mode. He is booked into the county jail | Draft; Record |
+
+### 47.5 The interview, by minutes into the recording
+
+The draft does not give the clock time. Eleven of its lines carry no time stamp and were typed or corrected by hand in the document. The video has to confirm each line below.
+
+| Recording time | Event | Note |
+|---|---|---|
+| 0:04 to 5:22 | Identification and small talk | |
+| 5:33 to 6:14 | A DPS agent introduces himself and tells him that he is under arrest and will be booked | |
+| 6:27 to 7:14 | The agent states the charge, online solicitation of a minor, and says that the State believes he was texting "a person who you assumed or believed to be underage." The agent mentions the car message | This comes before the warning |
+| 7:27 to 9:01 | The rights are read from the Texas waiver. He answers yes to both questions and signs | Section 22.7 |
+| 13:04 | The first open question: how did he end up here | |
+| 13:11 to 13:26 | "Trying to play a hero." "I think I knew it was bad." "Then I was about to leave" | The first line, and the line after the second, were corrected by hand |
+| 13:55 | "I was going to give her money and go." He repeats the agent's description: "kind of what you said, going to a hotel to meet a minor" | The word is borrowed from 6:27 |
+| 14:51 | He says that he is not married | A hand-added "No" |
+| 15:05 to 15:48 | Of other occasions: "definitely not underage." Then: "I told her. No ... the day before, like find another lifestyle ... And then I thought today maybe she just needs money" | The passage the government will rely on. The agent had not mentioned the day before |
+| 16:45 | On the car message: "I said just come down" | |
+| 17:56 to 18:13 | Told that he was hoping for a sexual act, he says no | First denial |
+| 22:05 to 22:35 | Asked whether he accepts responsibility for soliciting a minor online: "Yeah, I suppose, cause the way he phrased it," and then "Yeah" | A yes to the agent's wording |
+| 26:03 to 26:31 | Other occasions of meeting and giving money: "a few times," and "Not to minors. Never" | |
+| 28:01 to 29:24 | Told that he would have allowed sexual acts, he says no, and "That wasn't what I planned to do just to give her money and go about my day" | Second and third denials |
+| 29:53 | The agent: "you've already told me you knew that she was underage coming over here" | The agent's words. No reply is recorded, and no earlier line of his says it |
+| 30:26 to 30:53 | Asked whether this is the first time he has solicited a minor online: "Yeah. But if I say yes ... I do because I drove there" | A yes to the agent's wording, with a qualifier |
+| 31:30 to 31:44 | Asked whether this is the first time he has texted "with an underage girl for sex": "Yes" | A yes to the agent's wording |
+| 32:05 to 32:19 | Asked whether it was never his intention to have sex with her: "Yes, that is correct" | Fourth denial |
+| 32:28 to 1:20:29 | The polygraph: consent, questions, three charts, and being told that he did not do well | Out under M.R.E. 707 (section 8.2) |
+| 1:22:28 to 1:23:41 | A second agent asks which app he used. He says that he had "two or three" | |
+| 1:25:12 to 1:26:55 | A third agent says that he is seizing the phone. Asked for consent to copy it, and then for the passcode, he declines both. The agent says that a warrant will be sought | "I'm gonna say no" is a hand-added line |
+| 1:26:57 to 1:31:04 | An Army CID agent asks administrative questions only: name, unit, address. He says again that he is not married | Section 22.7 |
+| 1:32:26 to 1:33:10 | The phone is put into airplane mode at the agents' request | Section 26.1 |
+
+**Not in the draft:** any statement that he had texted the wrong number; any mention of a scam; the image search or the adult profile; and "look at my phone" (section 16.5).
+
+### 47.6 After the arrest, May to November 2026
+
+| Date | Event | Forum | Source |
+|---|---|---|---|
+| 1 May | Booked into the Bell County jail | Texas | Record |
+| 4 May | DPS announces eleven arrests in a three-day operation (section 22.8). A magistrate's warning and a financial questionnaire are logged. The Army CID initial report bears this date | Both | Record |
+| 5 May | Finding that he is not indigent | Texas | Record |
+| 15 May | A second questionnaire, and an order appointing counsel | Texas | Record |
+| 17 May | By his account, he writes the letter in jail, in 13 copies by hand. The copy photographed reads 22 May (section 38.1) | Texas | Relayed. Disputed only as to the day |
+| 19 May | The DPS report is dated. A request for copies is logged | Texas | Record |
+| 21 May | Reports under art. 16.22 are filed, sealed | Texas | Record |
+| 26 May | A copy request form is filed | Texas | Record |
+| 28 May | "Letter from defendant regarding case" is logged. A magistrate's notification is logged | Texas | Record |
+| 29 May | Bond is posted. He is released after 28 days | Texas | Record |
+| 11 Jun | The government's evidence packet file is created (section 22.1) | Army | Record |
+| 17 Jun | The case is filed in district court by indictment or information | Texas | Record |
+| 18 Jun | A request for copies is logged. Who asked is not shown | Texas | Record |
+| 24 Jun | Charges are preferred: four specifications. Spec 4 calls him "a married person" (section 37.1) | Army | Record |
+| 25 Jun | The charges are read to him in front of his company commander. Asked whether he has questions, he says no, and signs the receipt | Army | Record; Relayed |
+| July | He begins the recovery work described in section 35 | | Relayed |
+| 26 Jul | By his account, the number on the texting account expires | | Relayed |
+| 27 Jul | A motion and an order substituting counsel | Texas | Record |
+| Before the preliminary hearing | Defense counsel asks him why his record does not show a marriage. He says that he is not married. She calls the prosecutor | Army | Relayed |
+| Preliminary hearing, date not seen | The prosecutor says that he went on a website to look for a 15-year-old. The defense presents no evidence. Defense counsel says that the government is "rushing to failure" | Army | Relayed |
+| 10 Aug | The hearing officer's report. It rejects the claim about the website for lack of an advertisement, and records that Spec 4 should be removed | Army | Record, for the first; Relayed, for the second |
+| 14 to 24 Aug | A waiver of arraignment is filed. The arraignment set for 19 August is cancelled. An attorney fee voucher is logged | Texas | Record |
+| September | The government offers a plea to Spec 1 with 24 months of confinement and Specs 2 and 3 dismissed. He declines. The offer is later sent again once | Army | Relayed |
+| Late September | Counsel receives the report of the R.C.M. 706 evaluation. As relayed, it records him as "trying to be a hero." He says that he did not say that to the examiner | Army | Relayed. Disputed |
+| 28 Sep | He emails a newspaper reporter an account of the case and a list of seven errors | | Record. It is not privileged |
+| 30 Sep | The pretrial setting is reset for two weeks by agreement | Texas | Record |
+| Late September to early October | Spec 4 is formally removed | Army | Relayed |
+| 8 Oct | The government asks for excludable delay | Army | Record: the exhibit index |
+| 19 Oct | The pretrial order. The government gives notice of evidence of other acts under M.R.E. 404(b) | Army | Record: the exhibit index |
+| 22 Oct | The 120th day after preferral, by my count (section 29) | Army | |
+| 29 Oct | The draft transcript of the interview is created | Army | Record: the document's properties |
+| 16 Nov | The defense moves to dismiss for defective preferral and referral, which counsel describes as the motion on prosecution by two sovereigns, and moves to abate the proceedings. Two more defense motions are on the index without a date: to dismiss certain language of Spec 1, and to exclude evidence of other acts | Army | Record: the exhibit index |
+| 23 Nov | The government answers. Its answer on other acts encloses the log, two CID reports, the waiver, the interview disk and photos of the arrest scene. Its answer on preferral encloses a one-page memorandum of the same date | Army | Record: the exhibit index |
+| By 29 Nov | The docket shows a general court-martial on three specifications, a session on 8 December and trial on 8 to 12 March 2027 (section 42) | Army | Relayed |
+
+### 47.7 The session of 8 December 2026, and the disputed advertisement
+
+**The advertisement, in order**
+
+| When | Event | Source |
+|---|---|---|
+| 30 Apr | He answers an advertisement. At 16:54 he searches an image and reaches an adult's profile | Log; Record |
+| By 28 May | His letter says that he copied the image from the escort site, searched it, and that it matched a named adult. The letter is in the Texas court's file by this date | Section 38.1; Record |
+| June | The government's packet contains no advertisement | Section 22.1 |
+| Before 10 Aug | The claim that he looked for a 15-year-old is made and rejected for lack of an advertisement | Section 2 |
+| Date not seen | The government gives the defense the DPS operational plan, a set of slides, and states that its advertisements were the ones used in the operation. As relayed from counsel, the plan has four advertisements on four numbers: two female and two male | Relayed |
+| 8 Dec | A page of the two female advertisements is put before the judge | Relayed |
+
+**The session, as relayed.** The first two items are in the order given. The order of the rest is not known.
+
+1. At counsel's table, before argument, one of his counsel showed him a paper copy of the page and asked whether he had seen the advertisement. He said no twice, the second time loudly enough to reach the microphone. Counsel answered that they would talk about it afterwards.
+2. The page was entered by the defense, as part of a motion. One advertisement on it carries the undercover number and the other a different number. The advertisement was read aloud. He describes it as explicit, with the uncovered faces of women who look much younger than the image he remembers, and under different names.
+3. The defense argued that the advertisement was unnecessarily suggestive, which is an argument that the government induced the offense.
+4. The government said that he "cannot now say he did not know."
+5. The prosecutor said that the error in Spec 4 had been worked out by the system. Defense counsel said that the defense had found it, and that it had caused embarrassment and emotional impact.
+6. No ruling is known.
+
+**What the exhibit index shows.** Eleven appellate exhibits: the government's request for delay; the pretrial order; a document headed "Randomized Results"; four defense motions; and four government answers with enclosures (47.6). The boxes for rulings are blank. Two handwritten notes sit beside lines for defense exhibits. One reads "Photos." I could not read the other in full. No motion to suppress the interview, to compel discovery or an examiner, or for a bill of particulars is listed.
+
+**The three positions on the advertisement**
+
+| Who | Position |
+|---|---|
+| He | He never saw either advertisement. What he answered showed the image he searched, with no explicit wording. He would not have contacted an advertisement like the one read out. He cannot honestly say that he was induced |
+| His counsel, as relayed | They are working from what the government has provided until the phone is extracted. The argument is put conditionally: if he saw it, it induced him. Defenses may be prepared in the alternative |
+| The government, as relayed | These were the advertisements used. One carries the number he texted |
+
+**What would settle it**
+
+1. The thumbnails in his Google activity for 30 April, exported as they stand and with a date. They show the image he searched. If that image is not on the page, the page is not what he was looking at.
+2. The phone: the pages opened on 30 April and 1 May, and what is left in its cache.
+3. The slide file in its original form. Its properties record when it was made and last changed (section 22.1 used the same test on the packet).
+4. The site's own record of every posting that carried the undercover number, with dates and edits (section 45.3).
+5. The agent who made the advertisement, under oath. The DPS report says that troopers "were utilized for the pictures" (section 22.4).
+
+**Why it matters.** The two uses of the advertisement pull against each other. An argument that an explicit advertisement drew him in assumes that he saw it, and such an advertisement is also evidence of what he believed about her age. His position, that the advertisement showed an adult, goes to the belief the government has to prove on Specs 1 and 2. If the phone supports him, his is the stronger use, and the advertisement can be challenged before any panel sees it. If the phone shows that he opened the government's page, that is serious for both specifications. Only he knows what he saw.
+
+### 47.8 After the session, and the dates ahead
+
+| Date | Event | Source |
+|---|---|---|
+| 9 Dec | The draft transcript is last saved | Record: the document's properties |
+| 10 Dec | As relayed, another soldier arrested in the operation was to plead guilty. The result is not known to me | Relayed |
+| 9 to 14 Dec | He tells counsel in writing that he never saw the advertisement and cannot say that he was induced: the message of 1 May was a mistake, and after the address was given he suspected a scam. Counsel answer that the question should wait for the extraction; that the two other advertisements in the plan were male; that no request to preserve the texting account has been made, because the defense would prefer that the only copy of the messages be the agent's unless his differ in content; and that a second motions session is likely | Relayed |
+| By 14 Dec | As relayed, the government means to use its own phone examiner | Relayed |
+| Not set | A second motions session | Relayed |
+| 3 Feb 2027, 09:00 | A pretrial hearing in the district court | Record |
+| February 2027 | As relayed, the trial of a third soldier arrested in the operation | Relayed |
+| 8 to 12 Mar 2027 | Trial by general court-martial, before a panel with enlisted members | Section 42 |
+
+### 47.9 Where a time, an order or a fact is disputed or unknown
+
+| Point | His account | What the records show | What would settle it |
+|---|---|---|---|
+| Which advertisement he answered | One with the image he searched | A different page, produced from the operational plan | 47.7 |
+| What the thread showed at 15:49 on 1 May | "Possibly deleted"; he cannot definitely remember (section 15.1) | Nothing yet. Ordinary message records show sending and receipt, and not a deletion | The provider's records, if they survive; the examiner's test of the app (sections 25.2 and 26.4) |
+| Whether he registered whose number it was | The letter: he "messaged the wrong person" | The draft: he speaks of her as the person he refused the day before | The video; the other conversations of that afternoon |
+| When he made the connection | The letter: "after realizing texting wrong person." Relayed: a sign at 17:02 that the person was real | The draft: "then I thought today maybe she just needs money." The log has no message at 17:02. The agent's last lines are at 17:00:23 and 17:01:11, and his "Ya" is at 17:01:20 | Only he can say which message he means |
+| The removal of the apps and the arrest | Removed first, as a decision to leave | Both are put at 17:02 | The phone's record of the removal, to the second, against the body camera |
+| The cash | For the tire appointment the next morning | The reminder came at 16:00. The price was given at 15:53:32, and the withdrawal was at about 16:20. The store was paid by card. "Cash right?" came 31 minutes later | The shop's booking and estimate; the jail's property record |
+| The earlier occasion | 40 minutes to an hour at the same hotel | 26 minutes at the same exit, after a gap in the record | The underlying location points; the messages and any payment of that evening |
+| "Hero" | The interviewer's word | The draft has him saying it at 13:11, a hand-corrected line, and again at 23:16 to 23:41 in text that was not touched, before the agent uses it at 23:42 | The video |
+| "Look at my phone" | He told the agents to look (section 16.5) | Not in the draft. At 1:25 he declines consent and the passcode | The video; the body camera from the arrest |
+| The date of the letter | 17 May | The copy reads 22 May. Filed by 28 May | A certified copy of the filing |
+| The hearing officer's recommendation | As relayed on 5 Dec: six months and a bad-conduct discharge on Spec 3 | Section 3 records a bad-conduct discharge with no confinement | The report |
+| When the app was installed on 30 April | | 16:20 on the slide, 16:26 in the Play Store record | The phone |
+
+### 47.10 Corrections to earlier sections
+
+1. **Spec 4** (section 21.6). The hearing officer did not find the error. As relayed, defense counsel raised it with the prosecutor after asking him, and the report recorded that the specification should be removed.
+2. **"Look at my phone"** (sections 1 and 16.5). The draft has no such phrase, and it has him declining consent to copy the phone.
+3. **The advertisement** (sections 2 and 22.1). The packet had none. One has now been produced, and he disputes it.
+4. **The indictment** (section 29.5). The question whether he has been indicted is answered by the clerk's log: 17 June 2026.
+5. **"The same hotel"** (section 19.2). The location entry shows the same exit. Until the underlying points are read, that is the accurate description.
+6. **The session** (section 42.3). It has been held. What it decided is not known.
+
+Each of those passages now carries a note.
+
+### 47.11 What this changes
+
+1. **There is one timetable.** Sections 9 and 22.2 remain the detail for the two days. This section is the index to everything else.
+2. **The first factor in section 46 is partly known.** The matrix gave three outcomes for the interview (section 46.4). On the draft, the passage at 15:05 to 15:48 is close to the first, which favors the prosecution. The words "minor" and "underage" fit the second, because they are first the interviewer's and he qualifies his answers. Until the video is checked against the draft, the interview weighs for the government on what he believed, and Specs 1 and 2 depend more than before on what the phone shows.
+3. **The same draft helps him on the act.** He denies intending a sexual act at least four times, under pressure, on the day. That bears on Spec 2 and on Spec 3. If the government plays the interview, the defense can require those parts (section 34.4).
+4. **The advertisement has replaced the video as the main record not yet seen.** It can be tested before trial, and the test does not depend on his word.
+5. **His earlier accounts and the draft differ in three places:** who first said "hero," whether he told the agents to look at his phone, and whether he knew that evening whose number it had been. He should see the video with counsel before any of the three is repeated. This is an observation about the record. It is not a suggestion about what to say.
+6. **For counsel:** a verified transcript with speakers named; the slide file in its original form and the source of each photograph; a dated export of his Google activity for 30 April; whether anything filed states as fact that he saw the advertisement; the rulings; whether the possibility of a deleted thread, and the other conversations of 1 May, change the decision on preservation; and what the Texas court's file holds.
+7. **Section 1 has been updated, and section 7 has a new item, 28.**
